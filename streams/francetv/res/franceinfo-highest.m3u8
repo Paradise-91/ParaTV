@@ -1,10 +1,10 @@
 #EXTM3U
 #EXT-X-VERSION:5
-#EXT-X-MEDIA:TYPE=AUDIO,URI="https://simulcast-b.ftven.fr/ZXhwPTE3OTU5ODcyNjJ+YWNsPSUyZip+aG1hYz1hOTU5Y2UwMDY4Y2IzMTI2NTM3NDE5ZDBmNGIxOGQ1ODU1YzQwNWNmNWI1Yjg3Y2JmMTY5YWIwZmFmMDM2YmY4/simulcast/France_Info/hls_monde_frinfo/France_Info-mp4a_96000_fra=1.m3u8",GROUP-ID="audio-AACL-96",LANGUAGE="fr",NAME="Francais",DEFAULT=YES,AUTOSELECT=YES,CHANNELS="2"
-#EXT-X-MEDIA:TYPE=SUBTITLES,URI="https://simulcast-b.ftven.fr/ZXhwPTE3OTU5ODcyNjJ+YWNsPSUyZip+aG1hYz1hOTU5Y2UwMDY4Y2IzMTI2NTM3NDE5ZDBmNGIxOGQ1ODU1YzQwNWNmNWI1Yjg3Y2JmMTY5YWIwZmFmMDM2YmY4/simulcast/France_Info/hls_monde_frinfo/France_Info-dfxp_10000_qsa_SUBT=8.m3u8",GROUP-ID="text",LANGUAGE="qsa",NAME="Reserved for local use",DEFAULT=YES,AUTOSELECT=YES
-#EXT-X-MEDIA:TYPE=SUBTITLES,URI="https://simulcast-b.ftven.fr/ZXhwPTE3OTU5ODcyNjJ+YWNsPSUyZip+aG1hYz1hOTU5Y2UwMDY4Y2IzMTI2NTM3NDE5ZDBmNGIxOGQ1ODU1YzQwNWNmNWI1Yjg3Y2JmMTY5YWIwZmFmMDM2YmY4/simulcast/France_Info/hls_monde_frinfo/France_Info-dfxp_10000_qsm_CAPT=9.m3u8",GROUP-ID="text",LANGUAGE="qsm",NAME="Reserved for local use-9",AUTOSELECT=YES,CHARACTERISTICS="public.accessibility.describes-music-and-sound"
+#EXT-X-MEDIA:TYPE=AUDIO,URI="https://simulcast-b.ftven.fr/ZXhwPTE3OTU5OTQ0NDV+YWNsPSUyZip+aG1hYz01NmE0OTQ4ZjcwZWJjYTE3MDQzNDc1NGZiZDRiYjEyODU5ZTc5MmRlMzRjY2E2MTk2YzU5ODE0YThmMDAyZTBh/simulcast/France_Info/hls_monde_frinfo/France_Info-mp4a_96000_fra=1.m3u8",GROUP-ID="audio-AACL-96",LANGUAGE="fr",NAME="Francais",DEFAULT=YES,AUTOSELECT=YES,CHANNELS="2"
+#EXT-X-MEDIA:TYPE=SUBTITLES,URI="https://simulcast-b.ftven.fr/ZXhwPTE3OTU5OTQ0NDV+YWNsPSUyZip+aG1hYz01NmE0OTQ4ZjcwZWJjYTE3MDQzNDc1NGZiZDRiYjEyODU5ZTc5MmRlMzRjY2E2MTk2YzU5ODE0YThmMDAyZTBh/simulcast/France_Info/hls_monde_frinfo/France_Info-dfxp_10000_qsa_SUBT=8.m3u8",GROUP-ID="text",LANGUAGE="qsa",NAME="Reserved for local use",DEFAULT=YES,AUTOSELECT=YES
+#EXT-X-MEDIA:TYPE=SUBTITLES,URI="https://simulcast-b.ftven.fr/ZXhwPTE3OTU5OTQ0NDV+YWNsPSUyZip+aG1hYz01NmE0OTQ4ZjcwZWJjYTE3MDQzNDc1NGZiZDRiYjEyODU5ZTc5MmRlMzRjY2E2MTk2YzU5ODE0YThmMDAyZTBh/simulcast/France_Info/hls_monde_frinfo/France_Info-dfxp_10000_qsm_CAPT=9.m3u8",GROUP-ID="text",LANGUAGE="qsm",NAME="Reserved for local use-9",AUTOSELECT=YES,CHARACTERISTICS="public.accessibility.describes-music-and-sound"
 #EXT-X-STREAM-INF:BANDWIDTH=5947655,AVERAGE-BANDWIDTH=5406959,CODECS="avc1.640029,mp4a.40.2",RESOLUTION=1920x1080,FRAME-RATE=25.000,AUDIO="audio-AACL-96",SUBTITLES="text"
-https://simulcast-b.ftven.fr/ZXhwPTE3OTU5ODcyNjJ+YWNsPSUyZip+aG1hYz1hOTU5Y2UwMDY4Y2IzMTI2NTM3NDE5ZDBmNGIxOGQ1ODU1YzQwNWNmNWI1Yjg3Y2JmMTY5YWIwZmFmMDM2YmY4/simulcast/France_Info/hls_monde_frinfo/France_Info-avc1_5000000=2.m3u8
+https://simulcast-b.ftven.fr/ZXhwPTE3OTU5OTQ0NDV+YWNsPSUyZip+aG1hYz01NmE0OTQ4ZjcwZWJjYTE3MDQzNDc1NGZiZDRiYjEyODU5ZTc5MmRlMzRjY2E2MTk2YzU5ODE0YThmMDAyZTBh/simulcast/France_Info/hls_monde_frinfo/France_Info-avc1_5000000=2.m3u8
 #EXT-X-INDEPENDENT-SEGMENTS
 
-#Last refreshed on 29/11/2026 16:21:03 CET.
+#Last refreshed on 29/11/2026 18:20:45 CET.
