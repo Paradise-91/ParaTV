@@ -1,12 +1,14 @@
 #EXTM3U
 #EXT-X-VERSION:7
-#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_A1",NAME="und",DEFAULT=YES,CHANNELS="2",URI="https://live.eu-north-1b.cf.dmcdn.net/sec2(MQkFFXhhZYG0OFAcCyic6MFHVD2W4fuEfXM4NBRm0fn2cH-AFdW75UKylUn-plCoJ_985qjDjk1u8bPFpbQ8fKZ3gBNGk6S9UJ-N7sWRTxq8rPyVrCkrizMYYy8DkNzTX0UgGYpiRZ0GTXDaQ5bGkfrYtxrc1RFpaYTFCF_uB8IVQm62mbtnq8jSVqqPK-B1)/dm/008/3/x26eox4/s/live-aac-64.m3u8#cell=lcf-eu-north-1b"
-#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_A2",NAME="und",DEFAULT=YES,CHANNELS="2",URI="https://live.eu-north-1b.cf.dmcdn.net/sec2(MQkFFXhhZYG0OFAcCyic6MFHVD2W4fuEfXM4NBRm0fn2cH-AFdW75UKylUn-plCoJ_985qjDjk1u8bPFpbQ8fKZ3gBNGk6S9UJ-N7sWRTxq8rPyVrCkrizMYYy8DkNzTX0UgGYpiRZ0GTXDaQ5bGkfrYtxrc1RFpaYTFCF_uB8IVQm62mbtnq8jSVqqPK-B1)/dm/008/3/x26eox4/s/live-aac-128.m3u8#cell=lcf-eu-north-1b"
-#EXT-X-STREAM-INF:BANDWIDTH=782336,RESOLUTION=512x288,CODECS="avc1.420015,mp4a.40.5",NAME="380",AUDIO="group_A1"
-https://live.eu-north-1b.cf.dmcdn.net/sec2(MQkFFXhhZYG0OFAcCyic6MFHVD2W4fuEfXM4NBRm0fn2cH-AFdW75UKylUn-plCoJ_985qjDjk1u8bPFpbQ8fKZ3gBNGk6S9UJ-N7sWRTxq8rPyVrCkrizMYYy8DkNzTX0UgGYpiRZ0GTXDaQ5bGkfrYtxrc1RFpaYTFCF_uB8IVQm62mbtnq8jSVqqPK-B1)/dm/008/3/x26eox4/s/live-h264-380.m3u8#cell=lcf-eu-north-1b
-#EXT-X-STREAM-INF:BANDWIDTH=475136,RESOLUTION=320x180,CODECS="avc1.42000c,mp4a.40.5",NAME="240",AUDIO="group_A1"
-https://live.eu-north-1b.cf.dmcdn.net/sec2(MQkFFXhhZYG0OFAcCyic6MFHVD2W4fuEfXM4NBRm0fn2cH-AFdW75UKylUn-plCoJ_985qjDjk1u8bPFpbQ8fKZ3gBNGk6S9UJ-N7sWRTxq8rPyVrCkrizMYYy8DkNzTX0UgGYpiRZ0GTXDaQ5bGkfrYtxrc1RFpaYTFCF_uB8IVQm62mbtnq8jSVqqPK-B1)/dm/008/3/x26eox4/s/live-h264-240.m3u8#cell=lcf-eu-north-1b
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_A1",NAME="und",DEFAULT=YES,CHANNELS="2",URI="https://live.eu-north-1b.cf.dmcdn.net/sec2(m4V8nbWlvLjQ5icMKi90YtZuA3lEuihe5k4bfdKogbTfWYlNUnbyXVubWgK8K61znaSZWOf64XNodRUKwbWBHD9Sqi3b47GzcJMej03EdLefQuu5R2QeZWb8O0Y8CHKkyNVhe8K5w9YwiCdGhaEqylJblBhQol89QXexfMNCiy9JEfYNZRgJ5e91ayCwoVxu)/dm/008/3/x26eox4/s/live-aac-64.m3u8#cell=lcf-eu-north-1b"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="group_A2",NAME="und",DEFAULT=YES,CHANNELS="2",URI="https://live.eu-north-1b.cf.dmcdn.net/sec2(m4V8nbWlvLjQ5icMKi90YtZuA3lEuihe5k4bfdKogbTfWYlNUnbyXVubWgK8K61znaSZWOf64XNodRUKwbWBHD9Sqi3b47GzcJMej03EdLefQuu5R2QeZWb8O0Y8CHKkyNVhe8K5w9YwiCdGhaEqylJblBhQol89QXexfMNCiy9JEfYNZRgJ5e91ayCwoVxu)/dm/008/3/x26eox4/s/live-aac-128.m3u8#cell=lcf-eu-north-1b"
 #EXT-X-STREAM-INF:BANDWIDTH=1359872,RESOLUTION=848x477,CODECS="avc1.64001e,mp4a.40.2",NAME="480",AUDIO="group_A2"
-https://live.eu-north-1b.cf.dmcdn.net/sec2(MQkFFXhhZYG0OFAcCyic6MFHVD2W4fuEfXM4NBRm0fn2cH-AFdW75UKylUn-plCoJ_985qjDjk1u8bPFpbQ8fKZ3gBNGk6S9UJ-N7sWRTxq8rPyVrCkrizMYYy8DkNzTX0UgGYpiRZ0GTXDaQ5bGkfrYtxrc1RFpaYTFCF_uB8IVQm62mbtnq8jSVqqPK-B1)/dm/008/3/x26eox4/s/live-h264-480.m3u8#cell=lcf-eu-north-1b
+https://live.eu-north-1b.cf.dmcdn.net/sec2(m4V8nbWlvLjQ5icMKi90YtZuA3lEuihe5k4bfdKogbTfWYlNUnbyXVubWgK8K61znaSZWOf64XNodRUKwbWBHD9Sqi3b47GzcJMej03EdLefQuu5R2QeZWb8O0Y8CHKkyNVhe8K5w9YwiCdGhaEqylJblBhQol89QXexfMNCiy9JEfYNZRgJ5e91ayCwoVxu)/dm/008/3/x26eox4/s/live-h264-480.m3u8#cell=lcf-eu-north-1b
+#EXT-X-STREAM-INF:BANDWIDTH=475136,RESOLUTION=320x180,CODECS="avc1.42000c,mp4a.40.5",NAME="240",AUDIO="group_A1"
+https://live.eu-north-1b.cf.dmcdn.net/sec2(m4V8nbWlvLjQ5icMKi90YtZuA3lEuihe5k4bfdKogbTfWYlNUnbyXVubWgK8K61znaSZWOf64XNodRUKwbWBHD9Sqi3b47GzcJMej03EdLefQuu5R2QeZWb8O0Y8CHKkyNVhe8K5w9YwiCdGhaEqylJblBhQol89QXexfMNCiy9JEfYNZRgJ5e91ayCwoVxu)/dm/008/3/x26eox4/s/live-h264-240.m3u8#cell=lcf-eu-north-1b
+#EXT-X-STREAM-INF:BANDWIDTH=782336,RESOLUTION=512x288,CODECS="avc1.420015,mp4a.40.5",NAME="380",AUDIO="group_A1"
+https://live.eu-north-1b.cf.dmcdn.net/sec2(m4V8nbWlvLjQ5icMKi90YtZuA3lEuihe5k4bfdKogbTfWYlNUnbyXVubWgK8K61znaSZWOf64XNodRUKwbWBHD9Sqi3b47GzcJMej03EdLefQuu5R2QeZWb8O0Y8CHKkyNVhe8K5w9YwiCdGhaEqylJblBhQol89QXexfMNCiy9JEfYNZRgJ5e91ayCwoVxu)/dm/008/3/x26eox4/s/live-h264-380.m3u8#cell=lcf-eu-north-1b
+#EXT-X-STREAM-INF:BANDWIDTH=2179072,RESOLUTION=1280x720,CODECS="avc1.64001f,mp4a.40.2",NAME="720",AUDIO="group_A2"
+https://live.eu-north-1b.cf.dmcdn.net/sec2(m4V8nbWlvLjQ5icMKi90YtZuA3lEuihe5k4bfdKogbTfWYlNUnbyXVubWgK8K61znaSZWOf64XNodRUKwbWBHD9Sqi3b47GzcJMej03EdLefQuu5R2QeZWb8O0Y8CHKkyNVhe8K5w9YwiCdGhaEqylJblBhQol89QXexfMNCiy9JEfYNZRgJ5e91ayCwoVxu)/dm/008/3/x26eox4/s/live-h264-720.m3u8#cell=lcf-eu-north-1b
 
-#Last refreshed on 06/12/2026 09:19:51 CET.
+#Last refreshed on 06/12/2026 15:19:54 CET.
