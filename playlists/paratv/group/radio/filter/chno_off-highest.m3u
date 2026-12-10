@@ -1,7 +1,7 @@
 #EXTM3U
-# Generated on: 02/12/2026 20:24:40 CET+0100
+# Generated on: 10/12/2026 07:28:35 CET+0100
 
-#RADIO (6)
+#RADIO (316)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 dm-id="xqjkfz" tvg-logo="https://s1.dmcdn.net/u/1W-uR1gZDowPnQR9s/60x60" tvg-country="FR" group-title="RADIO",Europe 1 [1080p-dailymotion.com]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/misc/radio/res/europe-1-dm-highest.m3u8
@@ -20,3 +20,933 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/mis
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 dm-id="x26eox4" tvg-logo="https://i.imgur.com/ZIk6HLX.png" tvg-country="FR" group-title="RADIO",France Info [1080p-dailymotion.com]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/misc/radio/res/franceinfo-dm-highest.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://img.nrj.fr/NfWSlMIhthXhddtcYRGmmEhGhPA=/medias%2F2025%2F12%2Ffhtltm-7any-xb35chihreludml-afqea1jvzmtima0_693ff337c1092.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS [1080p-nrj.fr][NRJ]
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/nrj/tv/res/nrj-hits-highest.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://img.nrj.fr/exSdA9oVg-a0cAEEWuwNpOaZm-U=/medias%2F2026%2F12%2Fztumr7-z4umteu42izbnexnspauxj9djukclynmme0_6b0ecd8d708f9.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE TUBES TV [1080p-nostalgie.fr][NOSTALGIE]
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/nrj/tv/res/nostalgie-tubes-highest.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_logo_Premium_1400x1400px_bgblanc.png" tvg-country="FR" group-title="RADIO",NRJ [HD AAC][NRJ]
+https://streaming.nrjaudio.fm/ouj3jtnxeb5p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-10000-Hits_logo.jpg" tvg-country="FR" group-title="RADIO",NRJ 10 000 HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oumvnn8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-20-ANS-DE-SUPER-HITS.jpg" tvg-country="FR" group-title="RADIO",NRJ 20 ANS DE SUPER HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oupy2qbgddr9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-500-HITS-DANCE.jpg" tvg-country="FR" group-title="RADIO",NRJ 500 HITS DANCE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou5kmsirv93h
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-500-HITS-DE-L-ETE.jpg" tvg-country="FR" group-title="RADIO",NRJ 500 HITS DE L'ETE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouvtiboarp52
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrjacoustichits.jpeg" tvg-country="FR" group-title="RADIO",NRJ ACOUSTIC HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou3iqcuizv6i
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-afrobeats-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ AFROBEATS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouju93nxeb5p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-AFRO-HITS.jpg" tvg-country="FR" group-title="RADIO",NRJ AFRO HITS [HD AAC][NRJ]
+https://streaming.nrjaudio.fm/ou6bf8xp336f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-afro-house-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ AFRO HOUSE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/our6osvukkaq
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-At-Work.jpg" tvg-country="FR" group-title="RADIO",NRJ AT WORK [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou7xcof3s5gi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-BAD--BUNNY.jpg" tvg-country="FR" group-title="RADIO",NRJ BAD BUNNY [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oujuh5nxeb5p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-BESTS-HITS-2020-2026.jpg" tvg-country="FR" group-title="RADIO",NRJ BEST HITS 2020-2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouue4t5n3nje
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-BEST-HITS-EVER.jpg" tvg-country="FR" group-title="RADIO",NRJ BEST HITS EVER [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oumrai8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-best-of-afro-2026-1400x1400(1).jpg" tvg-country="FR" group-title="RADIO",NRJ BEST OF AFRO 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouar7zw2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-best-of-dance-2026-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ BEST OF DANCE 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/outpjz6ubafg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-BEST-OF-FRANCAIS.jpg" tvg-country="FR" group-title="RADIO",NRJ BEST OF FRANÇAIS 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouwroisk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-best-of-the-hits-2026-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ BEST OF HITS 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou72b9f3s5gi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-best-of-rap-2026-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ BEST OF RAP 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oudqui2h9r57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_BEST-OF-RAP-FRANCAIS.jpg" tvg-country="FR" group-title="RADIO",NRJ BEST OF RAP FRANCAIS 2025 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oujuibnxeb5p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_BOOST-MATINAL.jpg" tvg-country="FR" group-title="RADIO",NRJ BOOST MATINAL [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouv6ipoarp52
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ--WR--BRUNO-MARS.jpg" tvg-country="FR" group-title="RADIO",NRJ BRUNO MARS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouwrd4sk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ--WR--BTS.jpg" tvg-country="FR" group-title="RADIO",NRJ BTS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oudbsv2h9r57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_C-EST-MARSEILLE-BEBE.jpg" tvg-country="FR" group-title="RADIO",NRJ C'EST MARSEILLE BEBE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oupqwvbgddr9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-Chill.jpg" tvg-country="FR" group-title="RADIO",NRJ CHILL [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oumrsk8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-christmas-hits-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ CHRISTMAS HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouar7bw2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-Classic-Hits.jpg" tvg-country="FR" group-title="RADIO",NRJ CLASSIC HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oufdcptx4thg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_CLASSIC-RAP-FR.jpg" tvg-country="FR" group-title="RADIO",NRJ CLASSIC RAP FR [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouw86hsk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_CLASSIC-RAP-US.jpg" tvg-country="FR" group-title="RADIO",NRJ CLASSIC RAP US [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oupn23bgddr9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-CLASSIC--RNB.jpg" tvg-country="FR" group-title="RADIO",NRJ CLASSIC RNB [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouam9ow2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_CLASSIC_ROCK.jpg" tvg-country="FR" group-title="RADIO",NRJ CLASSIC ROCK [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouhm2bapu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-clubbin-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ CLUBBIN [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou8onegk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-CLUB-HITS.jpg" tvg-country="FR" group-title="RADIO",NRJ CLUB HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou8vm6gk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-dance-1400_21.10.jpg" tvg-country="FR" group-title="RADIO",NRJ DANCE [HD AAC][NRJ]
+https://streaming.nrjaudio.fm/ouyc4d36zcw2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-DANCE-2000.jpg" tvg-country="FR" group-title="RADIO",NRJ DANCE 2000' [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou5kwairv93h
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-dance-2026-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ DANCE 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oumo2g8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-DANCE-90.jpg" tvg-country="FR" group-title="RADIO",NRJ DANCE 90 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouwgqgsk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-dance-classics-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ DANCE CLASSICS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/outpzv6ubafg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-DANCE-HITS.jpg" tvg-country="FR" group-title="RADIO",NRJ DANCE HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouw8hnsk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-dance-son-ultra-hd-1400_21.10.jpg" tvg-country="FR" group-title="RADIO",NRJ DANCE SON ULTRA HD [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou2nwdpw5hs7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-DAVID--GUETTA.jpg" tvg-country="FR" group-title="RADIO",NRJ DAVID GUETTA [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/outdax6ubafg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_DEEP.jpg" tvg-country="FR" group-title="RADIO",NRJ DEEP [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouhseuapu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-detente-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ DETENTE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou87qegk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-DISNEY-HITS.jpg" tvg-country="FR" group-title="RADIO",NRJ DISNEY HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oudbxj2h9r57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_DJ-BENS.jpg" tvg-country="FR" group-title="RADIO",NRJ DJ BENS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouhs78apu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR--DRAKE.jpg" tvg-country="FR" group-title="RADIO",NRJ DRAKE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou3kxbuizv6i
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_EDM.jpg" tvg-country="FR" group-title="RADIO",NRJ EDM [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oumr2p8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_ELECTRO.jpg" tvg-country="FR" group-title="RADIO",NRJ ELECTRO [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/our78wvukkaq
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_ELECTRO-CHILL.jpg" tvg-country="FR" group-title="RADIO",NRJ ELECTRO CHILL [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ousrncm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_ELECTRO-FITNESS.jpg" tvg-country="FR" group-title="RADIO",NRJ ELECTRO FITNESS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oujy27nxeb5p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_EUROHOT-30.jpg" tvg-country="FR" group-title="RADIO",NRJ EUROHOT 30 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou62tvxp336f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_NRJ-EXTRAVADANCE.jpg" tvg-country="FR" group-title="RADIO",NRJ EXTRAVADANCE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ousrnpm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-extravadance-rentree-2026-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ EXTRAVADANCE RENTREE 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouar86w2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-extravadance-winter-2026-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ EXTRAVADANCE WINTER 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouvx2goarp52
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/wr_nrj_fan_power_1400.jpg" tvg-country="FR" group-title="RADIO",NRJ FAN POWER [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou87u4gk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_FIESTA.jpg" tvg-country="FR" group-title="RADIO",NRJ FIESTA [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ousgwhm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_FIESTA-LATINA.jpg" tvg-country="FR" group-title="RADIO",NRJ FIESTA LATINA [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ourf5qvukkaq
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-FlashBack.jpg" tvg-country="FR" group-title="RADIO",NRJ FLASHBACK [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouuko35n3nje
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-francais-2010--1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ FRANCAIS 2010' [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouyk5r36zcw2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-FRENCH-HITS.jpg" tvg-country="FR" group-title="RADIO",NRJ FRENCH HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou2n9fpw5hs7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_FUEGO-LATINO.jpg" tvg-country="FR" group-title="RADIO",NRJ FUEGO LATINO [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oug75trb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_FUNKY.jpg" tvg-country="FR" group-title="RADIO",NRJ FUNKY [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oubqddj25zuw
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-futures-hits-2027-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ FUTURS HITS 2027 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouykzt36zcw2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_GANGSTA-RAP.jpg" tvg-country="FR" group-title="RADIO",NRJ GANGSTA RAP [HD AAC][NRJ]
+https://streaming.nrjaudio.fm/oub3xtj25zuw
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR--GIMS.jpg" tvg-country="FR" group-title="RADIO",NRJ GIMS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouuc6k5n3nje
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-GOAT-HITS.jpg" tvg-country="FR" group-title="RADIO",NRJ GOAT HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oupyoxbgddr9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-Happy-Hits.jpg" tvg-country="FR" group-title="RADIO",NRJ HAPPY HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ousgsfm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_HARDSTYLE.jpg" tvg-country="FR" group-title="RADIO",NRJ HARDSTYLE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oug75vrb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-HIPHOP-RNB-HITS.jpg" tvg-country="FR" group-title="RADIO",NRJ HIP HOP RNB HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouw8ansk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_HITLIST.jpg" tvg-country="FR" group-title="RADIO",NRJ HITLIST [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouw8f9sk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-hits-1400x1400(1).jpg" tvg-country="FR" group-title="RADIO",NRJ HITS [HD AAC][NRJ]
+https://streaming.nrjaudio.fm/oudnxp2h9r57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-hits-2000--1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS 2000' [HD AAC][NRJ]
+https://streaming.nrjaudio.fm/oumoxm8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-hits-2010--1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS 2010' [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouamh3w2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-hits-2010-2015-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS 2010-2015 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou2yjzpw5hs7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-hits-2015-2020-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS 2015-2020 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou726if3s5gi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-HITS-2025.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS 2025 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouuc385n3nje
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-hits-2026-1400x1400(1).jpg" tvg-country="FR" group-title="RADIO",NRJ HITS 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou5za9irv93h
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-HITS-80.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS 80' [HD AAC][NRJ]
+https://streaming.nrjaudio.fm/oudnfx2h9r57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-HITS-90.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS 90 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou627gxp336f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-hits-afro-de-l-ete-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS AFRO DE L'ETE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouag4vw2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-hits-afro-du-moment-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS AFRO DU MOMENT [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou72t5f3s5gi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-hits-dance-du-moment-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS DANCE DU MOMENT [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouykk736zcw2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-NRJ-Hits-De-L-ete-2026.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS DE L'ETE 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oua8h7w2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-hits-du-moment-1400x1400(1).jpg" tvg-country="FR" group-title="RADIO",NRJ HITS DU MOMENT [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouqiikyoeo8p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_HITS-FOR-RUNNING.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS FOR RUNNING [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou6pz5xp336f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_HITS-FRANCAIS-2025.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS FRANCAIS 2025 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/out2i86ubafg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-hits-latino-du--moment-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS LATINO DU MOMENT [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouniyvqn5eyc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-hits-motivation-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS MOTIVATION [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oujujfnxeb5p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-hits-pour-le-sport-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS POUR LE SPORT [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ourtgavukkaq
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-hits-rap-de-l-ete-1400x1400 (1).jpg" tvg-country="FR" group-title="RADIO",NRJ HITS RAP DE L'ETE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouv6huoarp52
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-hits-rap-du-moment-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS RAP DU MOMENT [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouykug36zcw2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_HITS-REMIX.jpg" tvg-country="FR" group-title="RADIO",NRJ HITS REMIX [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou4we9htd2ko
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-hits-son-ultra-hd-1400x1400(1).jpg" tvg-country="FR" group-title="RADIO",NRJ HITS SON ULTRA HD [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouy5hb36zcw2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR--HUGEL.jpg" tvg-country="FR" group-title="RADIO",NRJ HUGEL [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou6braxp336f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_IBIZA.jpg" tvg-country="FR" group-title="RADIO",NRJ IBIZA [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/outdfu6ubafg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR--JUL.jpg" tvg-country="FR" group-title="RADIO",NRJ JUL [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ougoktrb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-justice-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ JUSTICE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oufpjrtx4thg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-katseye-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ KATSEYE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouqc3uyoeo8p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_KIZOMBA.jpg" tvg-country="FR" group-title="RADIO",NRJ KIZOMBA [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou8v8dgk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_K-POP.jpg" tvg-country="FR" group-title="RADIO",NRJ K-POP [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouhs4wapu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-LA-FRENCH-POP.jpg" tvg-country="FR" group-title="RADIO",NRJ LA FRENCH POP [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouv6kjoarp52
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_LA-PLAYLIST-100-FRANCAIS.jpg" tvg-country="FR" group-title="RADIO",NRJ LA PLAYLIST 100% HITS FRANCAIS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oupnxqbgddr9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-la-playlist-d-alex-warren-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LA PLAYLIST D'ALEX WARREN [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou72pzf3s5gi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-la-playlist-de-bruno-mars-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LA PLAYLIST DE BRUNO MARS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou2yn9pw5hs7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-la-playlist-de-dua-lipa-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LA PLAYLIST DE DUA LIPA [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouykiv36zcw2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-la-playlist-de-gims-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LA PLAYLIST DE GIMS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouniu7qn5eyc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-la-playlist-de-guetta-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LA PLAYLIST DE GUETTA [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouykef36zcw2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-la-playlist-de-marine-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LA PLAYLIST DE MARINE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ousovsm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-la-playlist-de-miley-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LA PLAYLIST DE MILEY [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou72xcf3s5gi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-la-playlist-de-mosimann-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LA PLAYLIST DE MOSIMANN [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouwvg3sk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-la-playlist-de-shakira-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LA PLAYLIST DE SHAKIRA [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ounikxqn5eyc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-la-playlist-de-teddy-swim-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LA PLAYLIST DE TEDDY SWIMS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ounic6qn5eyc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-la-playlist-de-vianney-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LA PLAYLIST DE VIANNEY [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oudqny2h9r57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-la-playlist-d-orelsan-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LA PLAYLIST D'ORELSAN [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouj5udnxeb5p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_LA-PLAYLIST-EXTRAVADANCE.jpg" tvg-country="FR" group-title="RADIO",NRJ LA PLAYLIST EXTRAVADANCE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou8v2igk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_LATINO.jpg" tvg-country="FR" group-title="RADIO",NRJ LATINO [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oumvyy8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-LATINO-2026.jpg" tvg-country="FR" group-title="RADIO",NRJ LATINO 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oubqppj25zuw
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_LATINO-CLASSICS.jpg" tvg-country="FR" group-title="RADIO",NRJ LATINO CLASSICS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oudb5z2h9r57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-LATINO-HITS.jpg" tvg-country="FR" group-title="RADIO",NRJ LATINO HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou3i3euizv6i
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-les-gagnants-des-nma-2025-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LES GAGNANTS DES NMA 2025 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouj5ipnxeb5p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-les-gagnants-des-nma-2026-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LES GAGNANTS DES NMA 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oupyuebgddr9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-les-hits-du-nouvel-an-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LES HITS DU NOUVEL AN [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ougfdarb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-les-hits-du-reveillon-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LES HITS DU REVEILLON [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou3ehsuizv6i
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-les-hits-qui-rechauffent-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LES HITS QUI RECHAUFFENT [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou3e9auizv6i
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-les-plus-grands-gagnants-des-nma-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LES PLUS GRANDS GAGNANTS DES NMA [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouwrr5sk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-le-supershow-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ LE SUPERSHOW [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou48g8htd2ko
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ--WR--LINKIN-PARK.jpg" tvg-country="FR" group-title="RADIO",NRJ LINKIN PARK [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouvfbfoarp52
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_LOUNGE.jpg" tvg-country="FR" group-title="RADIO",NRJ LOUNGE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oua828w2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-Love.jpg" tvg-country="FR" group-title="RADIO",NRJ LOVE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oudjhm2h9r57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-MADE-IN-FRANCE_05-02.jpg" tvg-country="FR" group-title="RADIO",NRJ MADE IN FRANCE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouhsrapu6pbr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_MANU-SUR-NRJ.jpg" tvg-country="FR" group-title="RADIO",NRJ MANU SUR NRJ [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/our7shvukkaq
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_METAL.jpg" tvg-country="FR" group-title="RADIO",NRJ METAL [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouhmbnapu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-michael-jackson-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ MICHAEL JACKSON [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouju7wnxeb5p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-music-awards-2026-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ MUSIC AWARDS 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouycc736zcw2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-NEW-DANCE-FRIDAY-06-05.jpg" tvg-country="FR" group-title="RADIO",NRJ NEW DANCE FRIDAY [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou4w4ahtd2ko
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-new-hits-friday-1400x1400(2).jpg" tvg-country="FR" group-title="RADIO",NRJ NEW HITS FRIDAY [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ousgaom4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-nma-2026-artistes-francophones-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ NMA 2026 ARTISTES FRANCOPHONES [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou3ee4uizv6i
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-nma-2026-artistes-internationaux-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ NMA 2026 ARTISTES INTERNATIONAUX [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ousooxm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-nma-2026-revelations-francophones-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ NMA 2026 REVELATIONS FRANCOPHONES [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oudnqu2h9r57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-nma-2026-revelations-internationales-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ NMA 2026 REVELATIONS INTERNATIONALES [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oupy3kbgddr9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-noel-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ NOEL [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ougftcrb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-No-Repeat.jpg" tvg-country="FR" group-title="RADIO",NRJ NO REPEAT [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouyioi36zcw2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-no-skip-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ NO SKIP [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ougttzrb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-nouveautes-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ NOUVEAUTES [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou7x5rf3s5gi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-nouveautes-du-mois-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ NOUVEAUTES DU MOIS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/our66rvukkaq
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-nouveautes-du-moment-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ NOUVEAUTES DU MOMENT [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou4m55htd2ko
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-nouveautes-francaises--1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ NOUVEAUTES FRANCAISES [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou76qmf3s5gi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-NOUVEAUTES-FRANCAISE_17-03.jpg" tvg-country="FR" group-title="RADIO",NRJ NOUVEAUTES RAP FRANCAIS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouvfg4oarp52
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-nouveaux-hits-2026-1400x1400(1).jpg" tvg-country="FR" group-title="RADIO",NRJ NOUVEAUX HITS 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouucqs5n3nje
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_ORIENTAL.jpg" tvg-country="FR" group-title="RADIO",NRJ ORIENTAL [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouhs9iapu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-PARTY-HITS.jpg" tvg-country="FR" group-title="RADIO",NRJ PARTY HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oumvqt8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-Pop.jpg" tvg-country="FR" group-title="RADIO",NRJ POP [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouwg2ask6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-Pop-Rock.jpg" tvg-country="FR" group-title="RADIO",NRJ POP ROCK [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou76jwf3s5gi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_POUR-LE-SPORT.jpg" tvg-country="FR" group-title="RADIO",NRJ POUR LE SPORT [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouy59236zcw2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR--QUE-CALOR.jpg" tvg-country="FR" group-title="RADIO",NRJ QUE CALOR [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oumo9q8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_RAI.jpg" tvg-country="FR" group-title="RADIO",NRJ RAI [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou8vwfgk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_RAP.jpg" tvg-country="FR" group-title="RADIO",NRJ RAP [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oumrha8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-RAP-2020.jpg" tvg-country="FR" group-title="RADIO",NRJ RAP 2000 [HD AAC][NRJ]
+https://streaming.nrjaudio.fm/ougfwqrb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-rap-2010--1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ RAP 2010' [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouwv8ysk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_RAP-2026.jpg" tvg-country="FR" group-title="RADIO",NRJ RAP 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouycap36zcw2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_RAP-FRANCAIS.jpg" tvg-country="FR" group-title="RADIO",NRJ RAP FRANCAIS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ounu8iqn5eyc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_RAP-US.jpg" tvg-country="FR" group-title="RADIO",NRJ RAP US [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouw84bsk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_REGGAE.jpg" tvg-country="FR" group-title="RADIO",NRJ REGGAE [HD AAC][NRJ]
+https://streaming.nrjaudio.fm/ouh8eyapu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_Reggaeton.jpg" tvg-country="FR" group-title="RADIO",NRJ REGGAETON [HD AAC][NRJ]
+https://streaming.nrjaudio.fm/outpyh6ubafg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-REGGAETON-FEVER.jpg" tvg-country="FR" group-title="RADIO",NRJ REGGAETON FEVER [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou5ztoirv93h
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-Relax.jpg" tvg-country="FR" group-title="RADIO",NRJ RELAX [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ougo8irb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-retrospective-dance-2026-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ RETROSPECTIVE DANCE 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouso6bm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-retrospective-francais-2026-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ RETROSPECTIVE FRANCAIS 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouhg77apu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-retrospective-hits-2026-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ RETROSPECTIVE HITS 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/outbq96ubafg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-retrospective-urban-2026-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NRJ RETROSPECTIVE URBAN 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oum7xt8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_RIHANNA.jpg" tvg-country="FR" group-title="RADIO",NRJ RIHANNA [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouh8nqapu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-RnB.jpg" tvg-country="FR" group-title="RADIO",NRJ RNB [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouamhfw2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_RNB-FR.jpg" tvg-country="FR" group-title="RADIO",NRJ RNB FR [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouquj3yoeo8p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-rnb-old-school-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ RNB OLD SCHOOL [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou5z8wirv93h
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_ROCK.jpg" tvg-country="FR" group-title="RADIO",NRJ ROCK [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oug7qvrb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_SHAKIRA.jpg" tvg-country="FR" group-title="RADIO",NRJ SHAKIRA [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou8754gk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_SPORT-MOTIVATION.jpg" tvg-country="FR" group-title="RADIO",NRJ SPORT MOTIVATION [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ousgxym4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-spring-break-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ SPRING BREAK [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouh82papu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-summer-chill-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ SUMMER CHILL [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouotrj7nfibk
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-SUMMER-CLASSICS.jpg" tvg-country="FR" group-title="RADIO",NRJ SUMMER CLASSICS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ougf5frb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ--WR--SUNSET.jpg" tvg-country="FR" group-title="RADIO",NRJ SUNSET [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ousv9cm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-superstars-2000-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ SUPERSTARS 2000 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ourtndvukkaq
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/surlaroute2.jpeg" tvg-country="FR" group-title="RADIO",NRJ SUR LA ROUTE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ougfugrb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ--WR--TAYLOR-SWIFT.jpg" tvg-country="FR" group-title="RADIO",NRJ TAYLOR SWIFT [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouhsomapu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_TECHNO-STORY.jpg" tvg-country="FR" group-title="RADIO",NRJ TECHNO STORY [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouvfmzoarp52
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR--TIKTOK.jpg" tvg-country="FR" group-title="RADIO",NRJ TIKTOK [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oun54jqn5eyc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_WR_TOP-100-DE-LA-DECENNIE.jpg" tvg-country="FR" group-title="RADIO",NRJ TOP 100 DE LA DECENNIE [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou87fbgk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-TROPICAL-HITS.jpg" tvg-country="FR" group-title="RADIO",NRJ TROPICAL HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou87zmgk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ-WR-URBAN-HITS.jpg" tvg-country="FR" group-title="RADIO",NRJ URBAN HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouhse4apu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-vice-city-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ VICE CITY [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou722ef3s5gi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-winter-hits-2026-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NRJ WINTER HITS 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouwv7csk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/nrj-zouk-v2.jpeg" tvg-country="FR" group-title="RADIO",NRJ ZOUK [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ousryem4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie_en_direct_sans_point_1400.png" tvg-country="FR" group-title="RADIO",NOSTALGIE [HD AAC][NOSTALGIE]
+https://streaming.nrjaudio.fm/oua8a3w2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR-100-Francais-80.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE 100% FRANCAIS 80 [HD AAC][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouh8z3apu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR--100-FRANCAIS-90.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE 100% FRANCAIS 90 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oumvgz8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-30-ans-de-tubes-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE 30 ANS DE TUBES [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oumrpo8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_500-TUBES-80.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE 500 TUBES 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ousvgwm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-60-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE 60 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ousrg6m4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie_60_70_en_direct_grand_1400x1400.png" tvg-country="FR" group-title="RADIO",NOSTALGIE 60 70 [HD AAC][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou7do3f3s5gi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-70-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE 70 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouvtu2oarp52
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR--80.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE 80 [HD AAC][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou87d3gk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR--80-90.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE 80 90 [HD AAC][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou6b7mxp336f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-90-1400x1400.png" tvg-country="FR" group-title="RADIO",NOSTALGIE 90 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ousg2xm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-a-la-cool-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE A LA COOL [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou4mxxhtd2ko
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-au-travail-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE AU TRAVAIL [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou8fr6gk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-avant-de-dormir-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE AVANT DE DORMIR [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouwvr3sk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_BLUES.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE BLUES [HD AAC][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou5zyjirv93h
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-bonne-musique-bonne-humeur-80-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE BONNE MUSIQUE BONNE HUMEUR 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouhg7wapu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR-BRITISH-80.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE BRITISH 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou3kmvuizv6i
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-british-attitude-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE BRITISH ATTITUDE [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouwrajsk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-celine-dion-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE CELINE DION [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou2q4fpw5hs7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR-CHANSONS-FRANCAISES.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE CHANSONS FRANCAISES [HD AAC][NOSTALGIE]
+https://streaming.nrjaudio.fm/ousv6jm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-chic-80-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE CHIC 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oupyf2bgddr9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-cine-80-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE CINE 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouag56w2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-crooners-1400x1400.JPG" tvg-country="FR" group-title="RADIO",NOSTALGIE CROONERS [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou87xqgk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR__CULTURE-FRANCAISE.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE CULTURE FRANCAISE [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oujuxgnxeb5p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR_DANCE-PARTY-90.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE DANCE PARTY 90 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ougobwrb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_DISCO-FEVER.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE DISCO FEVER [HD AAC][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouycjw36zcw2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-disco-funk-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE DISCO FUNK [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ougf4brb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-duos-80-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE DUOS 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou59azirv93h
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-eurodance-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE EURODANCE [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouucsb5n3nje
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA--WR--FANS--DES--ANNEES--80.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE FANS DES ANNEES 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouj3qxnxeb5p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-forever-90-s-1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE FOREVER 90'S [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou8fxngk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR_FRENCH-PARTY-80.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE FRENCH PARTY 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouamxmw2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_FUNK.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE FUNK [HD AAC][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou3khmuizv6i
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-funk-dance-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE FUNK & DANCE [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou488mhtd2ko
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_FUNKY-COLLECTOR.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE FUNKY COLLECTOR [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou7x6kf3s5gi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_FUNKY-PARTY.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE FUNKY PARTY [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou8o39gk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR_GENERATION-80.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE GENERATION 80 [HD AAC][NOSTALGIE]
+https://streaming.nrjaudio.fm/ougfsbrb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nosta90.jpeg" tvg-country="FR" group-title="RADIO",NOSTALGIE GENERATION 90 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oumokb8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-grasse-mat--1400-1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE GRASSE MAT' [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouqcckyoeo8p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_HEAVY-ROCK.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE HEAVY ROCK [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou5e3qirv93h
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR-ITALIA.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE ITALIA [HD AAC][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouv68eoarp52
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_ITALO-DISCO.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE ITALO DISCO [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oumvj78fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR-JAZZ.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE JAZZ [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouo6uw7nfibk
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR--JOHNNY-HALLYDAY.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE JOHNNY HALLYDAY [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oupn8tbgddr9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-la-playlist-de-Philippe-et-sandy-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE LA PLAYLIST DE PHILIPPE ET SANDY [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou6jn6xp336f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR-LEGENDES.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE LEGENDES [HD AAC][NOSTALGIE]
+https://streaming.nrjaudio.fm/ousvhem4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_LES-80-PLUS-GRANDS-TUBES-80.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE LES 80 PLUS GRANDS TUBES 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouwg8usk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-les-80-tubes-qui-font-les-annees-80--1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE LES 80 TUBES QUI FONT LES ANNEES 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ousofgm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_LES-PLUS-GRANDS-SLOWS.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE LES PLUS GRANDS SLOWS [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouq5ucyoeo8p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR-Les-Plus-Grands-Tubes.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE LES PLUS GRANDS TUBES [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ourf3jvukkaq
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_LES-PLUS-GRANDS-TUBES-FRANCAIS.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE LES PLUS GRANDS TUBES FRANCAIS [HD AAC][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouf2vztx4thg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_LES-TUBES-80-N-1.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE LES TUBES 80 N1 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouo6im7nfibk
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-les-tubes-80-qui-ont-fait-2026-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE LES TUBES 80 QUI ONT FAIT 2026 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou8fdygk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_LES-TUBES-MIXES.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE LES TUBES MIXES [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oua8s5w2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-live-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE LIVE [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou8fodgk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR--MADONNA.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE MADONNA [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oumoek8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_MEGATUBES.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE MEGATUBES [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouh889apu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/mj2.jpeg" tvg-country="FR" group-title="RADIO",NOSTALGIE MICHAEL JACKSON [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou87iagk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_MICHEL-SARDOU.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE MICHEL SARDOU [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouw8u7sk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA--WR--MINI--MIX--DE--MAX.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE MINI MIX [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou4wtxhtd2ko
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_MIX-80.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE MIX 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouagk2w2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-mylene-farmer-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE MYLENE FARMER [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouwrctsk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR-NEW-WAVE.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE NEW WAVE [HD AAC][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou4meehtd2ko
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-noel-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE NOEL [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oudny52h9r57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR_NOEL-80.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE NOEL 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oumofa8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-no-skip-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE NO SKIP [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou3ezhuizv6i
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-o-v-n-i-80-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE OVNI 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouodjk7nfibk
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-party-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE PARTY [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oum7or8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-party-80-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE PARTY 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouqis8yoeo8p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR-PEPITES-MAXI-45-TOURS.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE PEPITES MAXI 45 TOURS [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ougf6krb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-phil-collins-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE PHIL COLLINS [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou8ftjgk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR-POETES.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE POETES [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oua8s6w2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-pop-80-bonne-humeur--1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE POP 80 BONNE HUMEUR [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ougtderb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA--WR--POP--ROCK.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE POP ROCK [HD AAC][NOSTALGIE]
+https://streaming.nrjaudio.fm/ougfsyrb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-reveillons-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE REVEILLONS [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oudnuc2h9r57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-rock--1400-1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE ROCK [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oudqjq2h9r57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR-ROCK-70.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE ROCK 70 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oug7nsrb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR-ROCK-80.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE ROCK 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouw8xhsk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA--WR--ROCK--90.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE ROCK 90 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou6pd7xp336f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR-ROUTE-66.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE ROUTE 66 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oug7vkrb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_SATURDAY-NIGHT.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE SATURDAY NIGHT [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ou5evgirv93h
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR-SLOWS-80.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE SLOWS 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oufdxmtx4thg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_SOUL.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE SOUL [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oudjpq2h9r57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-stars-80-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE STARS 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouqcu5yoeo8p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-sur-la-route-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE SUR LA ROUTE [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouycqm36zcw2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie--the--rolling-stones-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE THE ROLLING STONES [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ougfz2rb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-tous-les-tubes-rock-1400-1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE TOUS LES TUBES ROCK [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouwrpwsk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_TOUS-LES-TUBES-TOUS-LES-STYLES.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE TOUS LES TUBES, TOUS LES STYLES [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oupqj5bgddr9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_TUBE_MACHINE.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE TUBE MACHINE [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouo6t37nfibk
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA-WR_USA-80.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE USA 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ounusuqn5eyc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/nostalgie-vice-80-1400x1400.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE VICE 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oup3izbgddr9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/173x173/NOSTA_WR_VOS-PEPITES-80-3.jpg" tvg-country="FR" group-title="RADIO",NOSTALGIE VOS PEPITES 80 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/oumov98fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/logo-RetC-2024-nplayer-V2.png" tvg-country="FR" group-title="RADIO",RIRE & CHANSONS [HD AAC][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/out2tu6ubafg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/rire-et-chansons-2000s-1400-1400.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS 2000'S [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/oub3gmj25zuw
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/rire-et-chansons-2010-s-1400.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS 2010'S [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ouuzht5n3nje
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/RIRE-WR-3-ans-de--Rire.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS 3 ANS DE RIRE [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ouvtfsoarp52
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/rire-et-chansons-80s-1400--1400.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS 80'S [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ouhgvhapu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/rire-et-chansons-90s-1400-1400.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS 90'S [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ousvunm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/RIRE-WR-All-Stars.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS ALL STARS [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ou3kk4uizv6i
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/RIRE-WR-Blagues.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS BLAGUES [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/oug7y8rb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/RIRE-WR-Canulars.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS CANULARS [HD AAC][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ouh87fapu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/RIRE-WR-Collectors.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS COLLECTORS [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ouukrq5n3nje
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/rirecomedyclub.jpeg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS COMEDY CLUB [HD AAC][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ousvhgm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/RIRE_WR__DUOS.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS DUOS [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ourf7gvukkaq
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/RIRE_WR__FUTURS_TALENTS.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS FUTURS TALENTS [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ousvdfm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/RIRE_WR_RIRE---HUMOUR-BELGE.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS HUMOUR BELGE [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/oumodx8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/RIRE_WR_IMPERTINENT.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS HUMOUR IMPERTINENT [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ouv6gzoarp52
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/rire-et-chansons-la-playlist-de-chantal-ladesou-1400x1400.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS LA PLAYLIST DE CHANTAL LADESOU [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ougtferb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/rire-et-chansons-la-playlist-de-f-x-demaison-1400x1400.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS LA PLAYLIST DE F.X DEMAISON [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ouso7dm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/rire-et-chansons-la-playlist-d-elie-semoun--1400-1400.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS LA PLAYLIST D'ELIE SEMOUN [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ouoddu7nfibk
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/RIRE-WR-Les-Interdits.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS LES INTERDITS [HD AAC][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ouoxg27nfibk
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/RIRE-WR-Nouveautes.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS NOUVEAUTES [HD AAC][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/oudn5k2h9r57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/RIRE_WR_100--NOUVELLE-GENERATION.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS NOUVELLE GENERATION [HD AAC][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/oumox68fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/RIRE--WR-One-Woman-Show.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS ONE WOMAN SHOW [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ouwgyvsk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/rire-et-chansons-rire-en-decembre-2026-1400x1400.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS RIRE EN DECEMBRE 2026 [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/oua8now2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/RIRE-WR-Sketches.jpg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS SKETCHES [HD AAC][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ou5zw4irv93h
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/rire/logos/173x173/rire-stand-up-v3.jpeg" tvg-country="FR" group-title="RADIO",RIRE ET CHANSONS STAND UP [HD AAC][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ou87w7gk7oiu
