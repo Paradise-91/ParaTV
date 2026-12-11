@@ -1,7 +1,7 @@
 #EXTM3U
-# Generated on: 11/12/2026 18:30:50 CET+0100
-# Total Channels: 778
-# Groups: BELGIQUE (1), CANALPLUS (7), EQUIDIA (28), FRANCE (36), FRANCE.TV (45), LEQUIPE.FR (3), NETPLUS.TV (115), RADIO (316), RMC-BFM (24), SAMSUNGTVPLUSFR (185), SWITZERLAND (5), TF1PLUS (11), TV5MONDE (2)
+# Generated on: 11/12/2026 19:27:57 CET+0100
+# Total Channels: 835
+# Groups: BELGIQUE (1), CANALPLUS (7), EQUIDIA (28), FRANCE (36), FRANCE.TV (45), LEQUIPE.FR (3), NETPLUS.TV (115), RADIO (373), RMC-BFM (24), SAMSUNGTVPLUSFR (185), SWITZERLAND (5), TF1PLUS (11), TV5MONDE (2)
 
 #FRANCE (36)
 #EXTINF:-1 tvg-chno="1" tvg-id="TF1.fr" epg-s="192" tvg-country="FR" group-title="FRANCE",1. TF1 [720p-tf1.fr]
@@ -263,11 +263,11 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/playo
 #EXTINF:-1 tvg-chno="152" tvg-country="FR" group-title="FRANCE.TV",152. MARTINIQUE 1ÈRE [NOT 24/7][1080p-france.tv]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/martinique-1ere.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="153" tvg-country="FR" group-title="FRANCE.TV",153. MAYOTTE 1ÈRE [NOT 24/7][1080p-france.tv]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/mayotte-1ere.m3u8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="154" tvg-country="FR" group-title="FRANCE.TV",154. NOUVELLE-CALÉDONIE 1ÈRE [NOT 24/7][1080p-france.tv]
+#EXTINF:-1 tvg-chno="153" tvg-country="FR" group-title="FRANCE.TV",153. NOUVELLE-CALÉDONIE 1ÈRE [NOT 24/7][1080p-france.tv]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/nouvelle-caledonie-1ere.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="154" tvg-country="FR" group-title="FRANCE.TV",154. POLYNÉSIE 1ÈRE [NOT 24/7][1080p-france.tv]
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/polynesie-1ere.m3u8
 
 #TF1PLUS (11)
 #EXTINF:-1 tvg-chno="200" tvg-country="FR" group-title="TF1PLUS",200. TF1
@@ -418,7 +418,7 @@ https://lfmmd.vedge.infomaniak.com/livecast/ik:compack_media_1/manifest.m3u8
 #EXTINF:-1 tvg-chno="515" tvg-id="CARAC5.ch" tvg-country="CH" group-title="SWITZERLAND",515. carac5 [1080p-carac.tv]
 https://lfmmd.vedge.infomaniak.com/livecast/ik:carac5/manifest.m3u8
 
-#RADIO (316)
+#RADIO (373)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="600" dm-id="xqjkfz" tvg-country="FR" group-title="RADIO",600. Europe 1 [1080p-dailymotion.com]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/misc/radio/europe-1-dm.m3u8
@@ -672,56 +672,56 @@ https://streaming.nrjaudio.fm/ouuc385n3nje
 #EXTINF:-1 tvg-chno="690" tvg-country="FR" group-title="RADIO",690. NRJ HITS 2026 [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou5za9irv93h
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="691" tvg-country="FR" group-title="RADIO",691. NRJ HITS 80' [HD AAC][NRJ]
+#EXTINF:-1 tvg-chno="691" tvg-country="FR" group-title="RADIO",691. NRJ HITS 2027 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouwvtesk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="692" tvg-country="FR" group-title="RADIO",692. NRJ HITS 80' [HD AAC][NRJ]
 https://streaming.nrjaudio.fm/oudnfx2h9r57
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="692" tvg-country="FR" group-title="RADIO",692. NRJ HITS 90 [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="693" tvg-country="FR" group-title="RADIO",693. NRJ HITS 90 [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou627gxp336f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="693" tvg-country="FR" group-title="RADIO",693. NRJ HITS AFRO DE L'ETE [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="694" tvg-country="FR" group-title="RADIO",694. NRJ HITS AFRO DE L'ETE [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouag4vw2dqao
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="694" tvg-country="FR" group-title="RADIO",694. NRJ HITS AFRO DU MOMENT [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="695" tvg-country="FR" group-title="RADIO",695. NRJ HITS AFRO DU MOMENT [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou72t5f3s5gi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="695" tvg-country="FR" group-title="RADIO",695. NRJ HITS DANCE DU MOMENT [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="696" tvg-country="FR" group-title="RADIO",696. NRJ HITS DANCE DU MOMENT [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouykk736zcw2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="696" tvg-country="FR" group-title="RADIO",696. NRJ HITS DE L'ETE 2026 [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="697" tvg-country="FR" group-title="RADIO",697. NRJ HITS DE L'ETE 2026 [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/oua8h7w2dqao
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="697" tvg-country="FR" group-title="RADIO",697. NRJ HITS DU MOMENT [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="698" tvg-country="FR" group-title="RADIO",698. NRJ HITS DU MOMENT [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouqiikyoeo8p
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="698" tvg-country="FR" group-title="RADIO",698. NRJ HITS FOR RUNNING [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="699" tvg-country="FR" group-title="RADIO",699. NRJ HITS FOR RUNNING [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou6pz5xp336f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="699" tvg-country="FR" group-title="RADIO",699. NRJ HITS FRANCAIS 2025 [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="700" tvg-country="FR" group-title="RADIO",700. NRJ HITS FRANCAIS 2025 [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/out2i86ubafg
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="700" tvg-country="FR" group-title="RADIO",700. NRJ HITS LATINO DU MOMENT [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="701" tvg-country="FR" group-title="RADIO",701. NRJ HITS LATINO DU MOMENT [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouniyvqn5eyc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="701" tvg-country="FR" group-title="RADIO",701. NRJ HITS MOTIVATION [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="702" tvg-country="FR" group-title="RADIO",702. NRJ HITS MOTIVATION [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/oujujfnxeb5p
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="702" tvg-country="FR" group-title="RADIO",702. NRJ HITS POUR LE SPORT [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="703" tvg-country="FR" group-title="RADIO",703. NRJ HITS POUR LE SPORT [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ourtgavukkaq
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="703" tvg-country="FR" group-title="RADIO",703. NRJ HITS RAP DE L'ETE [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="704" tvg-country="FR" group-title="RADIO",704. NRJ HITS RAP DE L'ETE [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouv6huoarp52
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="704" tvg-country="FR" group-title="RADIO",704. NRJ HITS RAP DU MOMENT [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="705" tvg-country="FR" group-title="RADIO",705. NRJ HITS RAP DU MOMENT [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouykug36zcw2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="705" tvg-country="FR" group-title="RADIO",705. NRJ HITS REMIX [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="706" tvg-country="FR" group-title="RADIO",706. NRJ HITS REMIX [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou4we9htd2ko
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="706" tvg-country="FR" group-title="RADIO",706. NRJ HITS SON ULTRA HD [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="707" tvg-country="FR" group-title="RADIO",707. NRJ HITS SON ULTRA HD [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouy5hb36zcw2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="707" tvg-country="FR" group-title="RADIO",707. NRJ HUGEL [128k MP3][NRJ]
-https://streaming.nrjaudio.fm/ou6braxp336f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="708" tvg-country="FR" group-title="RADIO",708. NRJ IBIZA [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/outdfu6ubafg
@@ -732,56 +732,56 @@ https://streaming.nrjaudio.fm/ougoktrb92oc
 #EXTINF:-1 tvg-chno="710" tvg-country="FR" group-title="RADIO",710. NRJ JUSTICE [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/oufpjrtx4thg
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="711" tvg-country="FR" group-title="RADIO",711. NRJ KATSEYE [128k MP3][NRJ]
-https://streaming.nrjaudio.fm/ouqc3uyoeo8p
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="712" tvg-country="FR" group-title="RADIO",712. NRJ KIZOMBA [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="711" tvg-country="FR" group-title="RADIO",711. NRJ KIZOMBA [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou8v8dgk7oiu
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="713" tvg-country="FR" group-title="RADIO",713. NRJ K-POP [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="712" tvg-country="FR" group-title="RADIO",712. NRJ K-POP [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouhs4wapu6pb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="714" tvg-country="FR" group-title="RADIO",714. NRJ LA FRENCH POP [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="713" tvg-country="FR" group-title="RADIO",713. NRJ LA FRENCH POP [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouv6kjoarp52
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="715" tvg-country="FR" group-title="RADIO",715. NRJ LA PLAYLIST 100% HITS FRANCAIS [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="714" tvg-country="FR" group-title="RADIO",714. NRJ LA PLAYLIST 100% HITS FRANCAIS [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/oupnxqbgddr9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="716" tvg-country="FR" group-title="RADIO",716. NRJ LA PLAYLIST D'ALEX WARREN [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="715" tvg-country="FR" group-title="RADIO",715. NRJ LA PLAYLIST D'ALEX WARREN [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou72pzf3s5gi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="717" tvg-country="FR" group-title="RADIO",717. NRJ LA PLAYLIST DE BRUNO MARS [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="716" tvg-country="FR" group-title="RADIO",716. NRJ LA PLAYLIST DE BRUNO MARS [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou2yn9pw5hs7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="718" tvg-country="FR" group-title="RADIO",718. NRJ LA PLAYLIST DE DUA LIPA [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="717" tvg-country="FR" group-title="RADIO",717. NRJ LA PLAYLIST DE DUA LIPA [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouykiv36zcw2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="719" tvg-country="FR" group-title="RADIO",719. NRJ LA PLAYLIST DE GIMS [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="718" tvg-country="FR" group-title="RADIO",718. NRJ LA PLAYLIST DE GIMS [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouniu7qn5eyc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="720" tvg-country="FR" group-title="RADIO",720. NRJ LA PLAYLIST DE GUETTA [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="719" tvg-country="FR" group-title="RADIO",719. NRJ LA PLAYLIST DE GUETTA [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouykef36zcw2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="721" tvg-country="FR" group-title="RADIO",721. NRJ LA PLAYLIST DE MARINE [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="720" tvg-country="FR" group-title="RADIO",720. NRJ LA PLAYLIST DE MARINE [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ousovsm4z85f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="722" tvg-country="FR" group-title="RADIO",722. NRJ LA PLAYLIST DE MILEY [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="721" tvg-country="FR" group-title="RADIO",721. NRJ LA PLAYLIST DE MILEY [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou72xcf3s5gi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="723" tvg-country="FR" group-title="RADIO",723. NRJ LA PLAYLIST DE MOSIMANN [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="722" tvg-country="FR" group-title="RADIO",722. NRJ LA PLAYLIST DE MOSIMANN [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouwvg3sk6j4d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="724" tvg-country="FR" group-title="RADIO",724. NRJ LA PLAYLIST DE SHAKIRA [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="723" tvg-country="FR" group-title="RADIO",723. NRJ LA PLAYLIST DE SHAKIRA [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ounikxqn5eyc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="725" tvg-country="FR" group-title="RADIO",725. NRJ LA PLAYLIST DE TEDDY SWIMS [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="724" tvg-country="FR" group-title="RADIO",724. NRJ LA PLAYLIST DE TEDDY SWIMS [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ounic6qn5eyc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="726" tvg-country="FR" group-title="RADIO",726. NRJ LA PLAYLIST DE VIANNEY [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="725" tvg-country="FR" group-title="RADIO",725. NRJ LA PLAYLIST DE VIANNEY [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/oudqny2h9r57
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="727" tvg-country="FR" group-title="RADIO",727. NRJ LA PLAYLIST D'ORELSAN [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="726" tvg-country="FR" group-title="RADIO",726. NRJ LA PLAYLIST D'ORELSAN [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouj5udnxeb5p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="727" tvg-country="FR" group-title="RADIO",727. NRJ LA PLAYLIST DU 31 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ourt2fvukkaq
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="728" tvg-country="FR" group-title="RADIO",728. NRJ LA PLAYLIST EXTRAVADANCE [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou8v2igk7oiu
@@ -798,155 +798,155 @@ https://streaming.nrjaudio.fm/oudb5z2h9r57
 #EXTINF:-1 tvg-chno="732" tvg-country="FR" group-title="RADIO",732. NRJ LATINO HITS [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou3i3euizv6i
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="733" tvg-country="FR" group-title="RADIO",733. NRJ LES GAGNANTS DES NMA 2025 [128k MP3][NRJ]
-https://streaming.nrjaudio.fm/ouj5ipnxeb5p
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="734" tvg-country="FR" group-title="RADIO",734. NRJ LES GAGNANTS DES NMA 2026 [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="733" tvg-country="FR" group-title="RADIO",733. NRJ LES GAGNANTS DES NMA 2026 [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/oupyuebgddr9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="735" tvg-country="FR" group-title="RADIO",735. NRJ LES HITS DU NOUVEL AN [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="734" tvg-country="FR" group-title="RADIO",734. NRJ LES HITS DU NOUVEL AN [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ougfdarb92oc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="736" tvg-country="FR" group-title="RADIO",736. NRJ LES HITS DU REVEILLON [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="735" tvg-country="FR" group-title="RADIO",735. NRJ LES HITS DU REVEILLON [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou3ehsuizv6i
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="737" tvg-country="FR" group-title="RADIO",737. NRJ LES HITS QUI RECHAUFFENT [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="736" tvg-country="FR" group-title="RADIO",736. NRJ LES HITS QUI RECHAUFFENT [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou3e9auizv6i
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="738" tvg-country="FR" group-title="RADIO",738. NRJ LES PLUS GRANDS GAGNANTS DES NMA [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="737" tvg-country="FR" group-title="RADIO",737. NRJ LES PLUS GRANDS GAGNANTS DES NMA [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouwrr5sk6j4d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="739" tvg-country="FR" group-title="RADIO",739. NRJ LE SUPERSHOW [128k MP3][NRJ]
-https://streaming.nrjaudio.fm/ou48g8htd2ko
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="740" tvg-country="FR" group-title="RADIO",740. NRJ LINKIN PARK [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="738" tvg-country="FR" group-title="RADIO",738. NRJ LINKIN PARK [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouvfbfoarp52
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="741" tvg-country="FR" group-title="RADIO",741. NRJ LOUNGE [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="739" tvg-country="FR" group-title="RADIO",739. NRJ LOUNGE [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/oua828w2dqao
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="742" tvg-country="FR" group-title="RADIO",742. NRJ LOVE [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="740" tvg-country="FR" group-title="RADIO",740. NRJ LOVE [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/oudjhm2h9r57
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="743" tvg-country="FR" group-title="RADIO",743. NRJ MADE IN FRANCE [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="741" tvg-country="FR" group-title="RADIO",741. NRJ MADE IN FRANCE [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouhsrapu6pbr
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="744" tvg-country="FR" group-title="RADIO",744. NRJ MANU SUR NRJ [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="742" tvg-country="FR" group-title="RADIO",742. NRJ MANU SUR NRJ [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/our7shvukkaq
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="745" tvg-country="FR" group-title="RADIO",745. NRJ METAL [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="743" tvg-country="FR" group-title="RADIO",743. NRJ METAL [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouhmbnapu6pb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="746" tvg-country="FR" group-title="RADIO",746. NRJ MICHAEL JACKSON [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="744" tvg-country="FR" group-title="RADIO",744. NRJ MICHAEL JACKSON [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouju7wnxeb5p
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="747" tvg-country="FR" group-title="RADIO",747. NRJ MUSIC AWARDS 2026 [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="745" tvg-country="FR" group-title="RADIO",745. NRJ MUSIC AWARDS 2026 [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouycc736zcw2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="748" tvg-country="FR" group-title="RADIO",748. NRJ NEW DANCE FRIDAY [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="746" tvg-country="FR" group-title="RADIO",746. NRJ NEW DANCE FRIDAY [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou4w4ahtd2ko
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="749" tvg-country="FR" group-title="RADIO",749. NRJ NEW HITS FRIDAY [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="747" tvg-country="FR" group-title="RADIO",747. NRJ NEW HITS FRIDAY [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ousgaom4z85f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="750" tvg-country="FR" group-title="RADIO",750. NRJ NMA 2026 ARTISTES FRANCOPHONES [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="748" tvg-country="FR" group-title="RADIO",748. NRJ NMA 2026 ARTISTES FRANCOPHONES [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou3ee4uizv6i
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="751" tvg-country="FR" group-title="RADIO",751. NRJ NMA 2026 ARTISTES INTERNATIONAUX [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="749" tvg-country="FR" group-title="RADIO",749. NRJ NMA 2026 ARTISTES INTERNATIONAUX [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ousooxm4z85f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="752" tvg-country="FR" group-title="RADIO",752. NRJ NMA 2026 REVELATIONS FRANCOPHONES [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="750" tvg-country="FR" group-title="RADIO",750. NRJ NMA 2026 REVELATIONS FRANCOPHONES [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/oudnqu2h9r57
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="753" tvg-country="FR" group-title="RADIO",753. NRJ NMA 2026 REVELATIONS INTERNATIONALES [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="751" tvg-country="FR" group-title="RADIO",751. NRJ NMA 2026 REVELATIONS INTERNATIONALES [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/oupy3kbgddr9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="754" tvg-country="FR" group-title="RADIO",754. NRJ NOEL [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="752" tvg-country="FR" group-title="RADIO",752. NRJ NOEL [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ougftcrb92oc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="755" tvg-country="FR" group-title="RADIO",755. NRJ NO REPEAT [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="753" tvg-country="FR" group-title="RADIO",753. NRJ NO REPEAT [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouyioi36zcw2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="756" tvg-country="FR" group-title="RADIO",756. NRJ NO SKIP [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="754" tvg-country="FR" group-title="RADIO",754. NRJ NO SKIP [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ougttzrb92oc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="757" tvg-country="FR" group-title="RADIO",757. NRJ NOUVEAUTES [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="755" tvg-country="FR" group-title="RADIO",755. NRJ NOUVEAUTES [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou7x5rf3s5gi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="758" tvg-country="FR" group-title="RADIO",758. NRJ NOUVEAUTES DU MOIS [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="756" tvg-country="FR" group-title="RADIO",756. NRJ NOUVEAUTES DU MOIS [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/our66rvukkaq
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="759" tvg-country="FR" group-title="RADIO",759. NRJ NOUVEAUTES DU MOMENT [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="757" tvg-country="FR" group-title="RADIO",757. NRJ NOUVEAUTES DU MOMENT [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou4m55htd2ko
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="760" tvg-country="FR" group-title="RADIO",760. NRJ NOUVEAUTES FRANCAISES [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="758" tvg-country="FR" group-title="RADIO",758. NRJ NOUVEAUTES FRANCAISES [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou76qmf3s5gi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="761" tvg-country="FR" group-title="RADIO",761. NRJ NOUVEAUTES RAP FRANCAIS [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="759" tvg-country="FR" group-title="RADIO",759. NRJ NOUVEAUTES RAP FRANCAIS [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouvfg4oarp52
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="762" tvg-country="FR" group-title="RADIO",762. NRJ NOUVEAUX HITS 2026 [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="760" tvg-country="FR" group-title="RADIO",760. NRJ NOUVEAUX HITS 2026 [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouucqs5n3nje
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="763" tvg-country="FR" group-title="RADIO",763. NRJ ORIENTAL [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="761" tvg-country="FR" group-title="RADIO",761. NRJ NUIT DE NOEL [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ouyk4x36zcw2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="762" tvg-country="FR" group-title="RADIO",762. NRJ ORIENTAL [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouhs9iapu6pb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="764" tvg-country="FR" group-title="RADIO",764. NRJ PARTY HITS [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="763" tvg-country="FR" group-title="RADIO",763. NRJ PARTY HITS [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/oumvqt8fnozc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="765" tvg-country="FR" group-title="RADIO",765. NRJ POP [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="764" tvg-country="FR" group-title="RADIO",764. NRJ POP [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouwg2ask6j4d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="766" tvg-country="FR" group-title="RADIO",766. NRJ POP ROCK [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="765" tvg-country="FR" group-title="RADIO",765. NRJ POP ROCK [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou76jwf3s5gi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="767" tvg-country="FR" group-title="RADIO",767. NRJ POUR LE SPORT [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="766" tvg-country="FR" group-title="RADIO",766. NRJ POUR LE SPORT [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouy59236zcw2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="768" tvg-country="FR" group-title="RADIO",768. NRJ QUE CALOR [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="767" tvg-country="FR" group-title="RADIO",767. NRJ QUE CALOR [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/oumo9q8fnozc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="769" tvg-country="FR" group-title="RADIO",769. NRJ RAI [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="768" tvg-country="FR" group-title="RADIO",768. NRJ RAI [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou8vwfgk7oiu
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="770" tvg-country="FR" group-title="RADIO",770. NRJ RAP [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="769" tvg-country="FR" group-title="RADIO",769. NRJ RAP [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/oumrha8fnozc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="771" tvg-country="FR" group-title="RADIO",771. NRJ RAP 2000 [HD AAC][NRJ]
+#EXTINF:-1 tvg-chno="770" tvg-country="FR" group-title="RADIO",770. NRJ RAP 2000 [HD AAC][NRJ]
 https://streaming.nrjaudio.fm/ougfwqrb92oc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="772" tvg-country="FR" group-title="RADIO",772. NRJ RAP 2010' [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="771" tvg-country="FR" group-title="RADIO",771. NRJ RAP 2010' [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouwv8ysk6j4d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="773" tvg-country="FR" group-title="RADIO",773. NRJ RAP 2026 [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="772" tvg-country="FR" group-title="RADIO",772. NRJ RAP 2026 [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouycap36zcw2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="774" tvg-country="FR" group-title="RADIO",774. NRJ RAP FRANCAIS [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="773" tvg-country="FR" group-title="RADIO",773. NRJ RAP FRANCAIS [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ounu8iqn5eyc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="775" tvg-country="FR" group-title="RADIO",775. NRJ RAP US [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="774" tvg-country="FR" group-title="RADIO",774. NRJ RAP US [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouw84bsk6j4d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="776" tvg-country="FR" group-title="RADIO",776. NRJ REGGAE [HD AAC][NRJ]
+#EXTINF:-1 tvg-chno="775" tvg-country="FR" group-title="RADIO",775. NRJ REGGAE [HD AAC][NRJ]
 https://streaming.nrjaudio.fm/ouh8eyapu6pb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="777" tvg-country="FR" group-title="RADIO",777. NRJ REGGAETON [HD AAC][NRJ]
+#EXTINF:-1 tvg-chno="776" tvg-country="FR" group-title="RADIO",776. NRJ REGGAETON [HD AAC][NRJ]
 https://streaming.nrjaudio.fm/outpyh6ubafg
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="778" tvg-country="FR" group-title="RADIO",778. NRJ REGGAETON FEVER [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="777" tvg-country="FR" group-title="RADIO",777. NRJ REGGAETON FEVER [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou5ztoirv93h
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="779" tvg-country="FR" group-title="RADIO",779. NRJ RELAX [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="778" tvg-country="FR" group-title="RADIO",778. NRJ RELAX [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ougo8irb92oc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="780" tvg-country="FR" group-title="RADIO",780. NRJ RETROSPECTIVE DANCE 2026 [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="779" tvg-country="FR" group-title="RADIO",779. NRJ RETROSPECTIVE DANCE 2026 [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouso6bm4z85f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="781" tvg-country="FR" group-title="RADIO",781. NRJ RETROSPECTIVE FRANCAIS 2026 [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="780" tvg-country="FR" group-title="RADIO",780. NRJ RETROSPECTIVE FRANCAIS 2026 [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouhg77apu6pb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="782" tvg-country="FR" group-title="RADIO",782. NRJ RETROSPECTIVE HITS 2026 [128k MP3][NRJ]
+#EXTINF:-1 tvg-chno="781" tvg-country="FR" group-title="RADIO",781. NRJ RETROSPECTIVE HITS 2026 [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/outbq96ubafg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="782" tvg-country="FR" group-title="RADIO",782. NRJ RETROSPECTIVE LATINO 2026 [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ou72nhf3s5gi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="783" tvg-country="FR" group-title="RADIO",783. NRJ RETROSPECTIVE URBAN 2026 [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/oum7xt8fnozc
@@ -969,11 +969,11 @@ https://streaming.nrjaudio.fm/oug7qvrb92oc
 #EXTINF:-1 tvg-chno="789" tvg-country="FR" group-title="RADIO",789. NRJ SHAKIRA [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ou8754gk7oiu
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="790" tvg-country="FR" group-title="RADIO",790. NRJ SPORT MOTIVATION [128k MP3][NRJ]
-https://streaming.nrjaudio.fm/ousgxym4z85f
+#EXTINF:-1 tvg-chno="790" tvg-country="FR" group-title="RADIO",790. NRJ SNOW HITS [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/oumo6s8fnozc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="791" tvg-country="FR" group-title="RADIO",791. NRJ SPRING BREAK [128k MP3][NRJ]
-https://streaming.nrjaudio.fm/ouh82papu6pb
+#EXTINF:-1 tvg-chno="791" tvg-country="FR" group-title="RADIO",791. NRJ SPORT MOTIVATION [128k MP3][NRJ]
+https://streaming.nrjaudio.fm/ousgxym4z85f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="792" tvg-country="FR" group-title="RADIO",792. NRJ SUMMER CHILL [128k MP3][NRJ]
 https://streaming.nrjaudio.fm/ouotrj7nfibk
@@ -1293,79 +1293,250 @@ https://streaming.nrjaudio.fm/oup3izbgddr9
 #EXTINF:-1 tvg-chno="897" tvg-country="FR" group-title="RADIO",897. NOSTALGIE VOS PEPITES 80 [128k MP3][NOSTALGIE]
 https://streaming.nrjaudio.fm/oumov98fnozc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="898" tvg-country="FR" group-title="RADIO",898. RIRE & CHANSONS [HD AAC][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="898" tvg-country="FR" group-title="RADIO",898. CHERIE 2000 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouf2ebtx4thg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="899" tvg-country="FR" group-title="RADIO",899. CHERIE 2000 CULTES [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouue9f5n3nje
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="900" tvg-country="FR" group-title="RADIO",900. CHERIE 90 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ou6p4cxp336f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="901" tvg-country="FR" group-title="RADIO",901. CHERIE ACOUSTIC [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouw8wysk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="902" tvg-country="FR" group-title="RADIO",902. CHERIE AMBIANCE 2000 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouodtq7nfibk
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="903" tvg-country="FR" group-title="RADIO",903. CHERIE AU COIN DU FEU [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouv6x8oarp52
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="904" tvg-country="FR" group-title="RADIO",904. CHERIE AU TRAVAIL [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ou4sxdhtd2ko
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="905" tvg-country="FR" group-title="RADIO",905. CHERIE BEST OF 2000 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/oupnesbgddr9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="906" tvg-country="FR" group-title="RADIO",906. CHERIE CHILL [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ousrbdm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="907" tvg-country="FR" group-title="RADIO",907. CHERIE CLASSICS [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouj389nxeb5p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="908" tvg-country="FR" group-title="RADIO",908. CHERIE CLASSICS 2000 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouarsfw2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="909" tvg-country="FR" group-title="RADIO",909. CHERIE CLUB 2000 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/oumo4y8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="910" tvg-country="FR" group-title="RADIO",910. CHERIE CRAZY IN LOVE [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ou767if3s5gi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="911" tvg-country="FR" group-title="RADIO",911. CHERIE CULTES [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouhgooapu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="912" tvg-country="FR" group-title="RADIO",912. CHERIE DANCE 2000 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouqcezyoeo8p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="913" tvg-country="FR" group-title="RADIO",913. CHERIE FEEL GOOD MUSIC [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouhshkapu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="914" tvg-country="FR" group-title="RADIO",914. CHERIE FIESTA 2000 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/our6pfvukkaq
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="915" tvg-country="FR" group-title="RADIO",915. CHERIE FM [HD AAC][CHERIE]
+https://streaming.nrjaudio.fm/oug7gyrb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="916" tvg-country="FR" group-title="RADIO",916. CHERIE FRANCAIS 2000 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouq58vyoeo8p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="917" tvg-country="FR" group-title="RADIO",917. CHERIE FRANCAIS CULTES 2000 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/outbpc6ubafg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="918" tvg-country="FR" group-title="RADIO",918. CHERIE FRENCHY [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ou6pk3xp336f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="919" tvg-country="FR" group-title="RADIO",919. CHERIE GARDE LA PECHE [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ousrb5m4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="920" tvg-country="FR" group-title="RADIO",920. CHERIE GENERATION 2000 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/out2zo6ubafg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="921" tvg-country="FR" group-title="RADIO",921. CHERIE GENERATION CELINE [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ou87b5gk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="922" tvg-country="FR" group-title="RADIO",922. CHERIE GENERATION J.LO [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ou2yimpw5hs7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="923" tvg-country="FR" group-title="RADIO",923. CHERIE GOOD MOOD [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouuzev5n3nje
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="924" tvg-country="FR" group-title="RADIO",924. CHERIE GOOD MORNING [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/oudbc42h9r57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="925" tvg-country="FR" group-title="RADIO",925. CHERIE HAPPY 2000 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ou2yuwpw5hs7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="926" tvg-country="FR" group-title="RADIO",926. CHERIE HAPPY HOUR [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouh89uapu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="927" tvg-country="FR" group-title="RADIO",927. CHERIE HIP HOP 2000 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ou48rghtd2ko
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="928" tvg-country="FR" group-title="RADIO",928. CHERIE ITALIE [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ou8vpigk7oiu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="929" tvg-country="FR" group-title="RADIO",929. CHERIE JAZZY [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ousryjm4z85f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="930" tvg-country="FR" group-title="RADIO",930. CHERIE LA PLAYLIST 2000'S [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouhmbtapu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="931" tvg-country="FR" group-title="RADIO",931. CHERIE LA PLAYLIST DE BRITNEY SPEARS [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ougtdhrb92oc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="932" tvg-country="FR" group-title="RADIO",932. CHERIE LA PLAYLIST DE SHERYFA LUNA [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouodpi7nfibk
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="933" tvg-country="FR" group-title="RADIO",933. CHERIE LA PLAYLIST D'MC SOLAAR [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouwvfcsk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="934" tvg-country="FR" group-title="RADIO",934. CHERIE LATINO [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouq5r7yoeo8p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="935" tvg-country="FR" group-title="RADIO",935. CHERIE LATINO 2000 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouod257nfibk
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="936" tvg-country="FR" group-title="RADIO",936. CHERIE LIBERTY CITY [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ou59w9irv93h
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="937" tvg-country="FR" group-title="RADIO",937. CHERIE LOVE SONGS [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouq5sgyoeo8p
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="938" tvg-country="FR" group-title="RADIO",938. CHERIE MIX 2000 BY DJ MAST [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/oum7vg8fnozc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="939" tvg-country="FR" group-title="RADIO",939. CHERIE NOËL [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/outpbe6ubafg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="940" tvg-country="FR" group-title="RADIO",940. CHERIE NO REPEAT [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouy5yr36zcw2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="941" tvg-country="FR" group-title="RADIO",941. CHERIE NO SKIP [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/oufpp8tx4thg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="942" tvg-country="FR" group-title="RADIO",942. CHERIE NOUVEAUTES [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/oubyh4j25zuw
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="943" tvg-country="FR" group-title="RADIO",943. CHERIE POP [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/oua8jew2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="944" tvg-country="FR" group-title="RADIO",944. CHERIE POP 2000 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouargxw2dqao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="945" tvg-country="FR" group-title="RADIO",945. CHERIE POUR LES MILLENNIALS [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/outbxu6ubafg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="946" tvg-country="FR" group-title="RADIO",946. CHERIE RAP 2000 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouv6enoarp52
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="947" tvg-country="FR" group-title="RADIO",947. CHERIE REVEILLON [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouv62roarp52
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="948" tvg-country="FR" group-title="RADIO",948. CHERIE RNB [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ou3c87uizv6i
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="949" tvg-country="FR" group-title="RADIO",949. CHERIE RNB 2000 [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/oupqhgbgddr9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="950" tvg-country="FR" group-title="RADIO",950. CHERIE SOFT ROCK [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/our7rmvukkaq
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="951" tvg-country="FR" group-title="RADIO",951. CHERIE SUN & SPORT [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouwrn8sk6j4d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="952" tvg-country="FR" group-title="RADIO",952. CHERIE SUR LA ROUTE [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouuedk5n3nje
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="953" tvg-country="FR" group-title="RADIO",953. CHERIE SWEET HOME [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ou4sbjhtd2ko
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="954" tvg-country="FR" group-title="RADIO",954. CHERIE ZEN [HD AAC][CHERIE]
+https://streaming.nrjaudio.fm/ou2q65pw5hs7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="955" tvg-country="FR" group-title="RADIO",955. RIRE & CHANSONS [HD AAC][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/out2tu6ubafg
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="899" tvg-country="FR" group-title="RADIO",899. RIRE ET CHANSONS 2000'S [128k MP3][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="956" tvg-country="FR" group-title="RADIO",956. RIRE ET CHANSONS 2000'S [128k MP3][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/oub3gmj25zuw
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="900" tvg-country="FR" group-title="RADIO",900. RIRE ET CHANSONS 2010'S [128k MP3][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="957" tvg-country="FR" group-title="RADIO",957. RIRE ET CHANSONS 2010'S [128k MP3][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ouuzht5n3nje
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="901" tvg-country="FR" group-title="RADIO",901. RIRE ET CHANSONS 3 ANS DE RIRE [128k MP3][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="958" tvg-country="FR" group-title="RADIO",958. RIRE ET CHANSONS 3 ANS DE RIRE [128k MP3][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ouvtfsoarp52
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="902" tvg-country="FR" group-title="RADIO",902. RIRE ET CHANSONS 80'S [128k MP3][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="959" tvg-country="FR" group-title="RADIO",959. RIRE ET CHANSONS 80'S [128k MP3][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ouhgvhapu6pb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="903" tvg-country="FR" group-title="RADIO",903. RIRE ET CHANSONS 90'S [128k MP3][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="960" tvg-country="FR" group-title="RADIO",960. RIRE ET CHANSONS 90'S [128k MP3][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ousvunm4z85f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="904" tvg-country="FR" group-title="RADIO",904. RIRE ET CHANSONS ALL STARS [128k MP3][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="961" tvg-country="FR" group-title="RADIO",961. RIRE ET CHANSONS ALL STARS [128k MP3][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ou3kk4uizv6i
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="905" tvg-country="FR" group-title="RADIO",905. RIRE ET CHANSONS BLAGUES [128k MP3][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="962" tvg-country="FR" group-title="RADIO",962. RIRE ET CHANSONS BLAGUES [128k MP3][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/oug7y8rb92oc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="906" tvg-country="FR" group-title="RADIO",906. RIRE ET CHANSONS CANULARS [HD AAC][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="963" tvg-country="FR" group-title="RADIO",963. RIRE ET CHANSONS CANULARS [HD AAC][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ouh87fapu6pb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="907" tvg-country="FR" group-title="RADIO",907. RIRE ET CHANSONS COLLECTORS [128k MP3][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="964" tvg-country="FR" group-title="RADIO",964. RIRE ET CHANSONS COLLECTORS [128k MP3][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ouukrq5n3nje
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="908" tvg-country="FR" group-title="RADIO",908. RIRE ET CHANSONS COMEDY CLUB [HD AAC][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="965" tvg-country="FR" group-title="RADIO",965. RIRE ET CHANSONS COMEDY CLUB [HD AAC][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ousvhgm4z85f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="909" tvg-country="FR" group-title="RADIO",909. RIRE ET CHANSONS DUOS [128k MP3][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="966" tvg-country="FR" group-title="RADIO",966. RIRE ET CHANSONS DUOS [128k MP3][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ourf7gvukkaq
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="910" tvg-country="FR" group-title="RADIO",910. RIRE ET CHANSONS FUTURS TALENTS [128k MP3][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="967" tvg-country="FR" group-title="RADIO",967. RIRE ET CHANSONS FUTURS TALENTS [128k MP3][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ousvdfm4z85f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="911" tvg-country="FR" group-title="RADIO",911. RIRE ET CHANSONS HUMOUR BELGE [128k MP3][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="968" tvg-country="FR" group-title="RADIO",968. RIRE ET CHANSONS HUMOUR BELGE [128k MP3][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/oumodx8fnozc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="912" tvg-country="FR" group-title="RADIO",912. RIRE ET CHANSONS HUMOUR IMPERTINENT [128k MP3][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="969" tvg-country="FR" group-title="RADIO",969. RIRE ET CHANSONS HUMOUR IMPERTINENT [128k MP3][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ouv6gzoarp52
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="913" tvg-country="FR" group-title="RADIO",913. RIRE ET CHANSONS LA PLAYLIST DE CHANTAL LADESOU [128k MP3][RIRE & CHANSONS]
-https://streaming.nrjaudio.fm/ougtferb92oc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="914" tvg-country="FR" group-title="RADIO",914. RIRE ET CHANSONS LA PLAYLIST DE F.X DEMAISON [128k MP3][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="970" tvg-country="FR" group-title="RADIO",970. RIRE ET CHANSONS LA PLAYLIST DE F.X DEMAISON [128k MP3][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ouso7dm4z85f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="915" tvg-country="FR" group-title="RADIO",915. RIRE ET CHANSONS LA PLAYLIST D'ELIE SEMOUN [128k MP3][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="971" tvg-country="FR" group-title="RADIO",971. RIRE ET CHANSONS LA PLAYLIST D'ELIE SEMOUN [128k MP3][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ouoddu7nfibk
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="916" tvg-country="FR" group-title="RADIO",916. RIRE ET CHANSONS LES INTERDITS [HD AAC][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="972" tvg-country="FR" group-title="RADIO",972. RIRE ET CHANSONS LA PLAYLIST DE NOEL [128k MP3][RIRE & CHANSONS]
+https://streaming.nrjaudio.fm/ouniz2qn5eyc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="973" tvg-country="FR" group-title="RADIO",973. RIRE ET CHANSONS LES INTERDITS [HD AAC][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ouoxg27nfibk
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="917" tvg-country="FR" group-title="RADIO",917. RIRE ET CHANSONS NOUVEAUTES [HD AAC][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="974" tvg-country="FR" group-title="RADIO",974. RIRE ET CHANSONS NOUVEAUTES [HD AAC][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/oudn5k2h9r57
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="918" tvg-country="FR" group-title="RADIO",918. RIRE ET CHANSONS NOUVELLE GENERATION [HD AAC][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="975" tvg-country="FR" group-title="RADIO",975. RIRE ET CHANSONS NOUVELLE GENERATION [HD AAC][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/oumox68fnozc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="919" tvg-country="FR" group-title="RADIO",919. RIRE ET CHANSONS ONE WOMAN SHOW [128k MP3][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="976" tvg-country="FR" group-title="RADIO",976. RIRE ET CHANSONS ONE WOMAN SHOW [128k MP3][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ouwgyvsk6j4d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="920" tvg-country="FR" group-title="RADIO",920. RIRE ET CHANSONS RIRE EN DECEMBRE 2026 [128k MP3][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="977" tvg-country="FR" group-title="RADIO",977. RIRE ET CHANSONS RIRE EN DECEMBRE 2026 [128k MP3][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/oua8now2dqao
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="921" tvg-country="FR" group-title="RADIO",921. RIRE ET CHANSONS SKETCHES [HD AAC][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="978" tvg-country="FR" group-title="RADIO",978. RIRE ET CHANSONS SKETCHES [HD AAC][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ou5zw4irv93h
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="922" tvg-country="FR" group-title="RADIO",922. RIRE ET CHANSONS STAND UP [HD AAC][RIRE & CHANSONS]
+#EXTINF:-1 tvg-chno="979" tvg-country="FR" group-title="RADIO",979. RIRE ET CHANSONS STAND UP [HD AAC][RIRE & CHANSONS]
 https://streaming.nrjaudio.fm/ou87w7gk7oiu
 
 #SAMSUNGTVPLUSFR (185)
