@@ -1,7 +1,7 @@
 #EXTM3U
-# Generated on: 16/12/2026 05:25:09 CET+0100
-# Total Channels: 833
-# Groups: BELGIQUE (1), CANALPLUS (7), EQUIDIA (28), FRANCE (36), FRANCE.TV (43), LEQUIPE.FR (3), NETPLUS.TV (115), RADIO (373), RMC-BFM (24), SAMSUNGTVPLUSFR (185), SWITZERLAND (5), TF1PLUS (11), TV5MONDE (2)
+# Generated on: 16/12/2026 06:25:36 CET+0100
+# Total Channels: 834
+# Groups: BELGIQUE (1), CANALPLUS (7), EQUIDIA (28), FRANCE (36), FRANCE.TV (44), LEQUIPE.FR (3), NETPLUS.TV (115), RADIO (373), RMC-BFM (24), SAMSUNGTVPLUSFR (185), SWITZERLAND (5), TF1PLUS (11), TV5MONDE (2)
 
 #FRANCE (36)
 #EXTINF:-1 tvg-chno="1" tvg-id="TF1.fr" epg-s="192" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TF1_color.png?h=100",1. TF1 [720p-tf1.fr]
@@ -126,13 +126,13 @@ https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
 #EXTINF:-1 tvg-chno="78",78. la chaine L'Équipe [1080p-lequipe.fr]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/lequipe/res/la-chaine-highest.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="79" dm-id="k6c3A07yUljlAzwkvtL" tvg-logo="https://s1.dmcdn.net/u/5LK8J1h8WpCCW2RY6/60x60",79. Tennis Channel [1080p-dailymotion.com]
+#EXTINF:-1 tvg-chno="79" dm-id="k6c3A07yUljlAzwkvtL" tvg-logo="https://s2.dmcdn.net/u/5LK8J1h8XhSY98H5_/60x60",79. Tennis Channel [1080p-dailymotion.com]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/lequipe/res/tennis-channel-dm-highest.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="80" dm-id="k5VKYQn5hAE4vfry927" tvg-logo="https://s1.dmcdn.net/u/5LK8J1h8WpCCW2RY6/60x60",80. Journal du Golf [1080p-dailymotion.com]
+#EXTINF:-1 tvg-chno="80" dm-id="k5VKYQn5hAE4vfry927" tvg-logo="https://s2.dmcdn.net/u/5LK8J1h8XhSY98H5_/60x60",80. Journal du Golf [1080p-dailymotion.com]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/lequipe/res/journal-du-golf-dm-highest.m3u8
 
-#FRANCE.TV (43)
+#FRANCE.TV (44)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="110" tvg-logo="https://i.imgur.com/YIDZWaa.png",110. FRANCE 2 [SSAI][1080p-france.tv]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/france-2-highest.m3u8
@@ -262,6 +262,9 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/p
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="152" tvg-logo="https://i.imgur.com/M4mQ8iG.png",152. NOUVELLE-CALÉDONIE 1ÈRE [NOT 24/7][1080p-france.tv]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/nouvelle-caledonie-1ere-highest.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="153" tvg-logo="https://i.imgur.com/M4mQ8iG.png",153. POLYNÉSIE 1ÈRE [NOT 24/7][1080p-france.tv]
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/polynesie-1ere-highest.m3u8
 
 #TF1PLUS (11)
 #EXTINF:-1 tvg-chno="200" tvg-logo="https://photos.tf1.fr/0/40/logo-tf1-2020-min-1c7c27-3e783b-0@3x.png",200. TF1
@@ -1576,7 +1579,7 @@ https://jmp2.uk/stvp-FRBB39000020C
 https://jmp2.uk/stvp-FR410000215
 #EXTINF:-1 tvg-chno="1020" tvg-id="FR260001659" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR260001659_20261208T061503SQUARE.png",1020. On n'est pas couché [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FR260001659
-#EXTINF:-1 tvg-chno="1021" tvg-id="FRBA2200010VN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBA2200010VN_20261208T061210SQUARE.png",1021. MyTime Movie Network [1080p-samsungtvplus]
+#EXTINF:-1 tvg-chno="1021" tvg-id="FRBA2200010VN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBA2200010VN_20261215T041054SQUARE.png",1021. MyTime Movie Network [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FRBA2200010VN
 #EXTINF:-1 tvg-chno="1022" tvg-id="FRAJ3800002W5" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRAJ3800002W5_20241015T042543SQUARE.png",1022. Pluto TV Ciné [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FRAJ3800002W5
@@ -1586,7 +1589,7 @@ https://jmp2.uk/stvp-FRBD3900001QP
 https://jmp2.uk/stvp-FRBC9000041F
 #EXTINF:-1 tvg-chno="1025" tvg-id="FR2600003OZ" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600003OZ_20250121T012912SQUARE.png",1025. Films Romantiques - Rakuten TV [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FR2600003OZ
-#EXTINF:-1 tvg-chno="1026" tvg-id="FRBB340000115" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBB340000115_20260804T051338SQUARE.png",1026. Emotion'L [1080p-samsungtvplus]
+#EXTINF:-1 tvg-chno="1026" tvg-id="FRBB340000115" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBB340000115_20261215T041108SQUARE.png",1026. Emotion'L [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FRBB340000115
 #EXTINF:-1 tvg-chno="1027" tvg-id="FRBB50000016B" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBB50000016B_20241030T154324SQUARE.png",1027. Runtime [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FRBB50000016B
@@ -1640,7 +1643,7 @@ https://jmp2.uk/stvp-FRBC900003KP
 https://jmp2.uk/stvp-FRBD1900006NA
 #EXTINF:-1 tvg-chno="1052" tvg-id="FRBD300000170" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD300000170_20260929T041428SQUARE.png",1052. Ardivision [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FRBD300000170
-#EXTINF:-1 tvg-chno="1053" tvg-id="FRBD4100002R7" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100002R7_20260528T055254SQUARE.png",1053. 750g [1080p-samsungtvplus]
+#EXTINF:-1 tvg-chno="1053" tvg-id="FRBD4100002R7" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100002R7_20261215T041131SQUARE.png",1053. 750g [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FRBD4100002R7
 #EXTINF:-1 tvg-chno="1054" tvg-id="FR26000128G" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR26000128G_20261208T061456SQUARE.png",1054. Nostagie Tubes [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FR26000128G
@@ -1668,7 +1671,7 @@ https://jmp2.uk/stvp-FRBD4800001P4
 https://jmp2.uk/stvp-FR30000271
 #EXTINF:-1 tvg-chno="1069" tvg-id="FRBC90000220" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC90000220_20250819T032502SQUARE.png",1069. Enquêtes de Choc [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FRBC90000220
-#EXTINF:-1 tvg-chno="1070" tvg-id="FRBD410000436" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD410000436_20261208T061433SQUARE.png",1070. Les secrets de nos régions [1080p-samsungtvplus]
+#EXTINF:-1 tvg-chno="1070" tvg-id="FRBD410000436" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD410000436_20261215T041138SQUARE.png",1070. Les secrets de nos régions [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FRBD410000436
 #EXTINF:-1 tvg-chno="1071" tvg-id="FR300004J5" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300004J5_20261201T053314SQUARE.png",1071. BFM Grands Reportages [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FR300004J5
@@ -1826,7 +1829,7 @@ https://jmp2.uk/stvp-FR4000003O1
 https://jmp2.uk/stvp-FR4000001TX
 #EXTINF:-1 tvg-chno="1178" tvg-id="FR42000023H" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR42000023H_20260324T034945SQUARE.png",1178. Moviesphere [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FR42000023H
-#EXTINF:-1 tvg-chno="1179" tvg-id="FR3600003DS" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3600003DS_20260127T040232SQUARE.png",1179. 100% Comedy [1080p-samsungtvplus]
+#EXTINF:-1 tvg-chno="1179" tvg-id="FR3600003DS" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3600003DS_20261215T041116SQUARE.png",1179. 100% Comedy [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FR3600003DS
 #EXTINF:-1 tvg-chno="1180" tvg-id="FR400000413" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR400000413_20251209T004503SQUARE.png",1180. Mayday: Catastrophe Aérienne [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FR400000413
@@ -1896,7 +1899,7 @@ https://jmp2.uk/stvp-FR2000005YM
 https://jmp2.uk/stvp-FR1400005J7
 #EXTINF:-1 tvg-chno="1219" tvg-id="FR2600010LM" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600010LM_20260929T041436SQUARE.png",1219. C'est pas sorcier [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FR2600010LM
-#EXTINF:-1 tvg-chno="1220" tvg-id="FR2100004D7" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2100004D7_20261208T061357SQUARE.png",1220. 100% Romance [1080p-samsungtvplus]
+#EXTINF:-1 tvg-chno="1220" tvg-id="FR2100004D7" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2100004D7_20261215T041124SQUARE.png",1220. 100% Romance [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FR2100004D7
 #EXTINF:-1 tvg-chno="1221" tvg-id="FR3000017Y1" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3000017Y1_20261020T053542SQUARE.png",1221. Confessions Intimes [1080p-samsungtvplus]
 https://jmp2.uk/stvp-FR3000017Y1
