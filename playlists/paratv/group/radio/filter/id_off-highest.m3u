@@ -1,7 +1,7 @@
 #EXTM3U
-# Generated on: 18/12/2026 19:27:19 CET+0100
+# Generated on: 23/12/2026 03:26:59 CET+0100
 
-#RADIO (373)
+#RADIO (380)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="600" tvg-logo="https://s1.dmcdn.net/u/1W-uR1gZDowPnQR9s/60x60" tvg-country="FR" group-title="RADIO",600. Europe 1 [1080p-dailymotion.com]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/misc/radio/res/europe-1-dm-highest.m3u8
@@ -26,6 +26,27 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/nrj/tv/res/nrj
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="607" tvg-logo="https://img.nrj.fr/exSdA9oVg-a0cAEEWuwNpOaZm-U=/medias%2F2026%2F12%2Fztumr7-z4umteu42izbnexnspauxj9djukclynmme0_6b0ecd8d708f9.jpg" tvg-country="FR" group-title="RADIO",607. NOSTALGIE TUBES TV [1080p-nostalgie.fr][NOSTALGIE]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/nrj/tv/res/nostalgie-tubes-highest.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="608" tvg-logo="https://i.imgur.com/y78NOeY.png" tvg-country="FR" group-title="RADIO",608. NRJ CITY ZEN [1080p][NRJ]
+https://origin.cityzen.vodfactorychannels.com/manifest.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="609" tvg-logo="https://i.imgur.com/NCdaT6O.png" tvg-country="FR" group-title="RADIO",609. NRJ COZY [1080p][NRJ]
+https://origin.cozy.vodfactorychannels.com/manifest.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="610" tvg-logo="https://i.imgur.com/XkewVc8.png" tvg-country="FR" group-title="RADIO",610. NRJ ESCAPE [1080p][NRJ]
+https://origin.nrjescape.vodfactorychannels.com/manifest.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="611" tvg-logo="https://img.nrj.fr/exSdA9oVg-a0cAEEWuwNpOaZm-U=/medias%2F2026%2F12%2Fztumr7-z4umteu42izbnexnspauxj9djukclynmme0_6b0ecd8d708f9.jpg" tvg-country="FR" group-title="RADIO",611. NOSTALGIE TUBES TV [1080p][NRJ]
+https://origin.nrjnostalgietubes.vodfactorychannels.com/manifest.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="612" tvg-logo="https://i.imgur.com/PmSYBeh.png" tvg-country="FR" group-title="RADIO",612. NRJ RAIN LOVER [1080p][NRJ]
+https://origin.rainlover.vodfactorychannels.com/manifest.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="613" tvg-logo="https://i.imgur.com/8YjBmct.png" tvg-country="FR" group-title="RADIO",613. NRJ UNDERWATER [1080p][NRJ]
+https://origin.underwater.vodfactorychannels.com/manifest.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="614" tvg-logo="https://i.imgur.com/2xwmSWi.png" tvg-country="FR" group-title="RADIO",614. NRJ WAVES [1080p][NRJ]
+https://origin.waves.vodfactorychannels.com/manifest.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="615" tvg-logo="https://players.nrjaudio.fm/live-metadata/player/img/player-files/nrj/logos/173x173/NRJ_logo_Premium_1400x1400px_bgblanc.png" tvg-country="FR" group-title="RADIO",615. NRJ [HD AAC][NRJ]
 https://streaming.nrjaudio.fm/ouj3jtnxeb5p

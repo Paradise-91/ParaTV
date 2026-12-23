@@ -1,7 +1,7 @@
 #EXTM3U
-# Generated on: 18/12/2026 19:27:19 CET+0100
+# Generated on: 23/12/2026 03:26:59 CET+0100
 
-#RADIO (373)
+#RADIO (380)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="RADIO",Europe 1 [1080p-dailymotion.com]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/misc/radio/res/europe-1-dm-highest.m3u8
@@ -26,6 +26,27 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/nrj/tv/res/nrj
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="RADIO",NOSTALGIE TUBES TV [1080p-nostalgie.fr][NOSTALGIE]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/nrj/tv/res/nostalgie-tubes-highest.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="RADIO",NRJ CITY ZEN [1080p][NRJ]
+https://origin.cityzen.vodfactorychannels.com/manifest.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="RADIO",NRJ COZY [1080p][NRJ]
+https://origin.cozy.vodfactorychannels.com/manifest.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="RADIO",NRJ ESCAPE [1080p][NRJ]
+https://origin.nrjescape.vodfactorychannels.com/manifest.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="RADIO",NOSTALGIE TUBES TV [1080p][NRJ]
+https://origin.nrjnostalgietubes.vodfactorychannels.com/manifest.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="RADIO",NRJ RAIN LOVER [1080p][NRJ]
+https://origin.rainlover.vodfactorychannels.com/manifest.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="RADIO",NRJ UNDERWATER [1080p][NRJ]
+https://origin.underwater.vodfactorychannels.com/manifest.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="RADIO",NRJ WAVES [1080p][NRJ]
+https://origin.waves.vodfactorychannels.com/manifest.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="RADIO",NRJ [HD AAC][NRJ]
 https://streaming.nrjaudio.fm/ouj3jtnxeb5p
