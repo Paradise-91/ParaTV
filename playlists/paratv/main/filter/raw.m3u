@@ -1,7 +1,7 @@
 #EXTM3U
-# Generated on: 23/12/2026 18:27:31 CET+0100
-# Total Channels: 855
-# Groups: BELGIQUE (1), CANALPLUS (7), EQUIDIA (28), FAST (13), FRANCE (36), FRANCE.TV (44), LEQUIPE.FR (3), NETPLUS.TV (115), RADIO (380), RMC-BFM (24), SAMSUNGTVPLUSFR (186), SWITZERLAND (5), TF1PLUS (11), TV5MONDE (2)
+# Generated on: 23/12/2026 19:27:59 CET+0100
+# Total Channels: 856
+# Groups: BELGIQUE (1), CANALPLUS (7), EQUIDIA (28), FAST (13), FRANCE (36), FRANCE.TV (45), LEQUIPE.FR (3), NETPLUS.TV (115), RADIO (380), RMC-BFM (24), SAMSUNGTVPLUSFR (186), SWITZERLAND (5), TF1PLUS (11), TV5MONDE (2)
 
 #FRANCE (36)
 #EXTINF:-1,TF1 [720p-tf1.fr]
@@ -132,7 +132,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/leq
 #EXTINF:-1,Tennis Channel [1080p-dailymotion.com]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/lequipe/tennis-channel-dm.m3u8
 
-#FRANCE.TV (44)
+#FRANCE.TV (45)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1,FRANCE 2 [SSAI][1080p-france.tv]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/france-2.m3u8
@@ -265,6 +265,9 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/mayot
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1,NOUVELLE-CALÉDONIE 1ÈRE [NOT 24/7][1080p-france.tv]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/nouvelle-caledonie-1ere.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1,POLYNÉSIE 1ÈRE [NOT 24/7][1080p-france.tv]
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/polynesie-1ere.m3u8
 
 #TF1PLUS (11)
 #EXTINF:-1,TF1
@@ -1121,6 +1124,9 @@ https://streaming.nrjaudio.fm/ouwvr3sk6j4d
 #EXTINF:-1,NOSTALGIE BLUES [HD AAC][NOSTALGIE]
 https://streaming.nrjaudio.fm/ou5zyjirv93h
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1,NOSTALGIE BONNE ANNEE 2027 [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/our6btvukkaq
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1,NOSTALGIE BONNE MUSIQUE BONNE HUMEUR 80 [128k MP3][NOSTALGIE]
 https://streaming.nrjaudio.fm/ouhg7wapu6pb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -1156,9 +1162,6 @@ https://streaming.nrjaudio.fm/ouycjw36zcw2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1,NOSTALGIE DISCO FUNK [128k MP3][NOSTALGIE]
 https://streaming.nrjaudio.fm/ougf4brb92oc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1,NOSTALGIE DUOS 80 [128k MP3][NOSTALGIE]
-https://streaming.nrjaudio.fm/ou59azirv93h
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1,NOSTALGIE EURODANCE [128k MP3][NOSTALGIE]
 https://streaming.nrjaudio.fm/ouucsb5n3nje
@@ -1298,6 +1301,9 @@ https://streaming.nrjaudio.fm/ougtderb92oc
 #EXTINF:-1,NOSTALGIE POP ROCK [HD AAC][NOSTALGIE]
 https://streaming.nrjaudio.fm/ougfsyrb92oc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1,NOSTALGIE POUR BIEN FINIR L' ANNEE [128k MP3][NOSTALGIE]
+https://streaming.nrjaudio.fm/ouhgfsapu6pb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1,NOSTALGIE REVEILLONS [128k MP3][NOSTALGIE]
 https://streaming.nrjaudio.fm/oudnuc2h9r57
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -1330,9 +1336,6 @@ https://streaming.nrjaudio.fm/ouqcu5yoeo8p
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1,NOSTALGIE SUR LA ROUTE [128k MP3][NOSTALGIE]
 https://streaming.nrjaudio.fm/ouycqm36zcw2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1,NOSTALGIE THE ROLLING STONES [128k MP3][NOSTALGIE]
-https://streaming.nrjaudio.fm/ougfz2rb92oc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1,NOSTALGIE TOUS LES TUBES ROCK [128k MP3][NOSTALGIE]
 https://streaming.nrjaudio.fm/ouwrpwsk6j4d
@@ -1375,6 +1378,9 @@ https://streaming.nrjaudio.fm/ou4sxdhtd2ko
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1,CHERIE BEST OF 2000 [128k MP3][CHERIE]
 https://streaming.nrjaudio.fm/oupnesbgddr9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1,CHERIE BONNES RESOLUTIONS [128k MP3][CHERIE]
+https://streaming.nrjaudio.fm/ouwrn8sk6j4d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1,CHERIE CHILL [128k MP3][CHERIE]
 https://streaming.nrjaudio.fm/ousrbdm4z85f
@@ -1510,9 +1516,6 @@ https://streaming.nrjaudio.fm/oupqhgbgddr9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1,CHERIE SOFT ROCK [128k MP3][CHERIE]
 https://streaming.nrjaudio.fm/our7rmvukkaq
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1,CHERIE SUN & SPORT [128k MP3][CHERIE]
-https://streaming.nrjaudio.fm/ouwrn8sk6j4d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1,CHERIE SUR LA ROUTE [128k MP3][CHERIE]
 https://streaming.nrjaudio.fm/ouuedk5n3nje
