@@ -1,12 +1,12 @@
 #EXTM3U
-# Generated on: 28/12/2026 19:29:01 CET+0100
-# Total Channels: 907
-# Groups: BELGIQUE (1), CANALPLUS (7), EQUIDIA (28), FAST (13), FRANCE (48), FRANCE.TV (44), LEQUIPE.FR (4), NETPLUS.TV (115), RADIO (380), REDGE (16), RMC-BFM (24), SAMSUNGTVPLUSFR (186), SWITZERLAND (5), TF1PLUS (34), TV5MONDE (2)
+# Generated on: 28/12/2026 20:27:44 CET+0100
+# Total Channels: 910
+# Groups: BELGIQUE (1), CANALPLUS (7), EQUIDIA (28), FAST (13), FRANCE (48), FRANCE.TV (43), LEQUIPE.FR (5), NETPLUS.TV (115), RADIO (380), REDGE (16), RMC-BFM (24), SAMSUNGTVPLUSFR (186), SWITZERLAND (5), TF1PLUS (37), TV5MONDE (2)
 
 #FRANCE (48)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="TF1.fr" epg-s="192" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TF1_color.png?h=100" tvg-country="FR" group-title="FRANCE",TF1 [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/TvousddCmo7ZhUf.m3u8
+https://alive-tf1-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDM0NSwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5NDUsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL1RGMS9jbWFmL291dCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6IiJ9.LxYC5fGvkolwOIE9qtcetWjUgeY6Fu5aMNjZYZpbAS4/prod/TF1/cmaf/out/TF1.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="TF1.fr" epg-s="192" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TF1_color.png?h=100" tvg-country="FR" group-title="FRANCE",TF1 [1080p-redge.media]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
@@ -47,7 +47,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/arte/arte.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 epg-s="111" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine_arte-5637da-a7b07d-0@3x.png" tvg-country="FR" group-title="FRANCE",ARTE [1080p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/ANhczyL6sZalYzlU.m3u8
+https://alive-art-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDM2NCwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5NjQsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL0FSVC9jbWFmLWFnci9vdXQiLCJzdWIiOiJlNzIwMzhjMzU5NDg0MDc1YjgzOGUwNjY5NWI3ZDQ5NiIsInZpZGVvaWQiOiIifQ.uLF44l7thDfca_vCZGwKNqq5PDX-B0jjaWnkCcW6q4A/prod/ART/cmaf-agr/out/ART.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="Arte.fr" epg-s="111" tvg-logo="https://i.imgur.com/GqWBPJY.png" tvg-country="FR" group-title="FRANCE",Arte [1080p-france.tv]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/arte.m3u8
@@ -56,7 +56,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/arte.
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/lcp-public-senat.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="LaChaineParlementaire.fr" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-e8ce53-52275d-0@3x.png" tvg-country="FR" group-title="FRANCE",LCP - PUBLIC SÉNAT [1080p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/mNbNvURXR1k13Bb.m3u8
+https://alive-lcp-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDM1NywiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5NTcsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL0xDUC9jbWFmLWFnci9vdXQiLCJzdWIiOiJlNzIwMzhjMzU5NDg0MDc1YjgzOGUwNjY5NWI3ZDQ5NiIsInZpZGVvaWQiOiIifQ.zwh8cDBWblu3VoLYq1zvIZaOsVXuCiNQ4hX0ZNidNsM/prod/LCP/cmaf-agr/out/LCP.m3u8
 #EXTINF:-1 tvg-id="PublicSenat2424.fr" dm-id="xkxbzc" epg-s="2013" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/publicsenat-100x100.png?h=100" tvg-country="FR" group-title="FRANCE",Public Sénat [480p-dailymotion.com]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -64,13 +64,13 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/pu
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="TMC.fr" epg-s="195" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TMC_color.png?h=100" tvg-country="FR" group-title="FRANCE",TMC [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/Y0nZdvzRCzIspS8.m3u8
+https://alive-tmc-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDM1MSwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5NTEsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL1RNQy9jbWFmL291dCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6IiJ9.tKRxQT-0vtRrJdBK_kIj2YOBWg3H5Jkhr8sNCAach4Q/prod/TMC/cmaf/out/TMC.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="TMC.fr" epg-s="195" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TMC_color.png?h=100" tvg-country="FR" group-title="FRANCE",TMC [1080p-redge.media]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="NT1.fr" epg-s="446" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TFX_color.png?h=100" tvg-country="FR" group-title="FRANCE",TFX [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/VMLfvGUpexqeiMz.m3u8
+https://alive-tfx-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDMzOCwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5MzgsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL1RGWC9jbWFmL291dCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6IiJ9.KC4f8sz6i0aAwZVvVz6YtvRwN9Pm9wUeQLaIm6xi31A/prod/TFX/cmaf/out/TFX.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="Gulli.fr" epg-s="482" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/GULLI100x100.png?h=100" tvg-country="FR" group-title="FRANCE",Gulli [576p-gulli.fr]
 https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-gulli/cmaf_q2hyb21h/hls-short-sd.m3u8
@@ -84,7 +84,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnew
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="LCI.fr" epg-s="112" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/LCI_color.png?h=100" tvg-country="FR" group-title="FRANCE",LCI [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/Zogc11MEC9a4nCiO.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/GaGNrawBtSBYW2kb.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="FranceInfo.fr" epg-s="2111" tvg-logo="https://i.imgur.com/hwaz7xG.png" tvg-country="FR" group-title="FRANCE",France Info [1080p-france.tv]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/franceinfo.m3u8
@@ -95,13 +95,13 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/csta
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="NOVO19.fr" epg-s="4138" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-2-e9fde7-2f16e5-0@3x.png" tvg-country="FR" group-title="FRANCE",NOVO19 [1080p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/mNJH6a4rApWX9cy.m3u8
+https://alive-nov-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDM3MSwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5NzEsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL05PVi9jbWFmLWFnci9vdXQiLCJzdWIiOiJlNzIwMzhjMzU5NDg0MDc1YjgzOGUwNjY5NWI3ZDQ5NiIsInZpZGVvaWQiOiIifQ.TCEOJ_mZN3UKkCpiRTaaObCWDXziNJ0G2UP8oEOC-TY/prod/NOV/cmaf-agr/out/NOV.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="NOVO19.fr" epg-s="4138" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/Novo19100x100.png?h=100" tvg-country="FR" group-title="FRANCE",NOVO 19 [1080p-redge.media]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="TF1SeriesFilms.fr" epg-s="1404" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TF1_Series_Films_color.png?h=100" tvg-country="FR" group-title="FRANCE",TF1 Séries Films [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/OZzOjUZ8n9c9wwk4.m3u8
+https://alive-tsf-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDMzMiwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5MzIsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL1RTRi9jbWFmL291dCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6IiJ9.ouj7aeenKhkyvv9cgJ6PSXmjoQLyRQRL9f9iGuK9iXI/prod/TSF/cmaf/out/TSF.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="TF1SeriesFilms.fr" epg-s="1404" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TF1_Series_Films_color.png?h=100" tvg-country="FR" group-title="FRANCE",TF1 Séries Films [1080p-redge.media]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
@@ -109,7 +109,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/play
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/lequipe/la-chaine-l-equipe-en-direct-dm.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="LEquipe21.fr" epg-s="1401" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/L_Equipe_color.png?h=100" tvg-country="FR" group-title="FRANCE",LA CHAÎNE L'ÉQUIPE [1080p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/Q0Xh0GSFFv2VSsC1.m3u8
+https://alive-equ-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDMxOSwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5MTksImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL0VRVS9jbWFmLWFnci9vdXQiLCJzdWIiOiJlNzIwMzhjMzU5NDg0MDc1YjgzOGUwNjY5NWI3ZDQ5NiIsInZpZGVvaWQiOiIifQ.cFMsvhuIUAaWvNUdKYmh_GHDSoHM9cZ--CQvfsSWxq0/prod/EQU/cmaf-agr/out/EQU.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="6ter.fr" epg-s="1403" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/6ter_color.png?h=100" tvg-country="FR" group-title="FRANCE",6ter [1080p-redge.media]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
@@ -130,7 +130,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playli
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/figaro/tv.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="ViaGrandParis.fr" epg-s="3768" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/LEFIGARO100x100couleur.png?h=100" tvg-country="FR" group-title="FRANCE",LE FIGARO TV [1080p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/o7JSo5T6RDwmOpmX.m3u8
+https://alive-fig-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDMyNSwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5MjUsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL0ZJRy9jbWFmLWFnci9vdXQiLCJzdWIiOiJlNzIwMzhjMzU5NDg0MDc1YjgzOGUwNjY5NWI3ZDQ5NiIsInZpZGVvaWQiOiIifQ.PbQy38pD1JCG6a-SlYjQK3dQLHMbuxLlPh8AiX0Z7tk/prod/FIG/cmaf-agr/out/FIG.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="CanalPlus.fr" epg-s="34" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_color.png?h=100" tvg-country="FR" group-title="FRANCE",CANAL+ EN CLAIR [1080p-canalplus.com]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/canalplusclair-hd.m3u8
@@ -167,7 +167,7 @@ https://ott.tv5monde.com/Content/HLS/Live/channel(fbs)/variant.m3u8
 #EXTINF:-1 tvg-id="TV5MondeInfo.fr" tvg-logo="https://i.imgur.com/hDscsNi.png" tvg-country="FR" group-title="TV5MONDE",TV5MONDE Info [1080p-tv5monde.com]
 https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
 
-#LEQUIPE.FR (4)
+#LEQUIPE.FR (5)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-country="FR" group-title="LEQUIPE.FR",la chaine L'Équipe [1080p-lequipe.fr]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/lequipe/la-chaine.m3u8
@@ -180,8 +180,11 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/leq
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 dm-id="k6c3A07yUljlAzwkvtL" tvg-logo="https://s2.dmcdn.net/u/5LK8J1hCdbycy39A1/60x60" tvg-country="FR" group-title="LEQUIPE.FR",Tennis Channel [1080p-dailymotion.com]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/lequipe/tennis-channel-dm.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://s2.dmcdn.net/u/5LK8J1h3ErhFPNv6D/60x60" tvg-country="FR" group-title="LEQUIPE.FR",L'Équipe live 1 [1080p-lequipe.fr]
+https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/lequipe/live-1.m3u8
 
-#FRANCE.TV (44)
+#FRANCE.TV (43)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YIDZWaa.png" tvg-country="FR" group-title="FRANCE.TV",FRANCE 2 [SSAI][1080p-france.tv]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/france-2.m3u8
@@ -311,113 +314,119 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/playo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://i.imgur.com/M4mQ8iG.png" tvg-country="FR" group-title="FRANCE.TV",NOUVELLE-CALÉDONIE 1ÈRE [NOT 24/7][1080p-france.tv]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/nouvelle-caledonie-1ere.m3u8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://i.imgur.com/M4mQ8iG.png" tvg-country="FR" group-title="FRANCE.TV",POLYNÉSIE 1ÈRE [NOT 24/7][1080p-france.tv]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/polynesie-1ere.m3u8
 
-#TF1PLUS (34)
+#TF1PLUS (37)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-tf1-2020-min-1c7c27-3e783b-0@3x.png" tvg-country="FR" group-title="TF1PLUS",TF1
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/TvousddCmo7ZhUf.m3u8
+https://alive-tf1-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDM0NSwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5NDUsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL1RGMS9jbWFmL291dCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6IiJ9.LxYC5fGvkolwOIE9qtcetWjUgeY6Fu5aMNjZYZpbAS4/prod/TF1/cmaf/out/TF1.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-tmc-2020-min-4fcb24-b5323c-0@3x.png" tvg-country="FR" group-title="TF1PLUS",TMC
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/Y0nZdvzRCzIspS8.m3u8
+https://alive-tmc-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDM1MSwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5NTEsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL1RNQy9jbWFmL291dCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6IiJ9.tKRxQT-0vtRrJdBK_kIj2YOBWg3H5Jkhr8sNCAach4Q/prod/TMC/cmaf/out/TMC.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-tfx-2020-min-2ac5f0-2f567e-0@3x.png" tvg-country="FR" group-title="TF1PLUS",TFX
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/VMLfvGUpexqeiMz.m3u8
+https://alive-tfx-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDMzOCwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5MzgsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL1RGWC9jbWFmL291dCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6IiJ9.KC4f8sz6i0aAwZVvVz6YtvRwN9Pm9wUeQLaIm6xi31A/prod/TFX/cmaf/out/TFX.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-tf1sf-2020-min-4957cb-3dbe13-0@3x.png" tvg-country="FR" group-title="TF1PLUS",TF1 SÉRIES FILMS
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/OZzOjUZ8n9c9wwk4.m3u8
+https://alive-tsf-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDMzMiwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5MzIsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL1RTRi9jbWFmL291dCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6IiJ9.ouj7aeenKhkyvv9cgJ6PSXmjoQLyRQRL9f9iGuK9iXI/prod/TSF/cmaf/out/TSF.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-lci-2020-min-a0978b-a422bb-0@3x.png" tvg-country="FR" group-title="TF1PLUS",LCI
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/Zogc11MEC9a4nCiO.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/GaGNrawBtSBYW2kb.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-lequipe-1-3a8544-a40f82-0@3x.png" tvg-country="FR" group-title="TF1PLUS",LA CHAÎNE L'EQUIPE
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/Q0Xh0GSFFv2VSsC1.m3u8
+https://alive-equ-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDMxOSwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5MTksImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL0VRVS9jbWFmLWFnci9vdXQiLCJzdWIiOiJlNzIwMzhjMzU5NDg0MDc1YjgzOGUwNjY5NWI3ZDQ5NiIsInZpZGVvaWQiOiIifQ.cFMsvhuIUAaWvNUdKYmh_GHDSoHM9cZ--CQvfsSWxq0/prod/EQU/cmaf-agr/out/EQU.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-5ed4ef-d51e3f-0@3x.png" tvg-country="FR" group-title="TF1PLUS",LE FIGARO TV
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/o7JSo5T6RDwmOpmX.m3u8
+https://alive-fig-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDMyNSwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5MjUsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL0ZJRy9jbWFmLWFnci9vdXQiLCJzdWIiOiJlNzIwMzhjMzU5NDg0MDc1YjgzOGUwNjY5NWI3ZDQ5NiIsInZpZGVvaWQiOiIifQ.PbQy38pD1JCG6a-SlYjQK3dQLHMbuxLlPh8AiX0Z7tk/prod/FIG/cmaf-agr/out/FIG.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine_arte-5637da-a7b07d-0@3x.png" tvg-country="FR" group-title="TF1PLUS",ARTE
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/ANhczyL6sZalYzlU.m3u8
+https://alive-art-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDM2NCwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5NjQsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL0FSVC9jbWFmLWFnci9vdXQiLCJzdWIiOiJlNzIwMzhjMzU5NDg0MDc1YjgzOGUwNjY5NWI3ZDQ5NiIsInZpZGVvaWQiOiIifQ.uLF44l7thDfca_vCZGwKNqq5PDX-B0jjaWnkCcW6q4A/prod/ART/cmaf-agr/out/ART.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-e8ce53-52275d-0@3x.png" tvg-country="FR" group-title="TF1PLUS",LCP - PUBLIC SÉNAT
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/mNbNvURXR1k13Bb.m3u8
+https://alive-lcp-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDM1NywiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5NTcsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL0xDUC9jbWFmLWFnci9vdXQiLCJzdWIiOiJlNzIwMzhjMzU5NDg0MDc1YjgzOGUwNjY5NWI3ZDQ5NiIsInZpZGVvaWQiOiIifQ.zwh8cDBWblu3VoLYq1zvIZaOsVXuCiNQ4hX0ZNidNsM/prod/LCP/cmaf-agr/out/LCP.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-2-e9fde7-2f16e5-0@3x.png" tvg-country="FR" group-title="TF1PLUS",NOVO19
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/mNJH6a4rApWX9cy.m3u8
+https://alive-nov-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDM3MSwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5NzEsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL05PVi9jbWFmLWFnci9vdXQiLCJzdWIiOiJlNzIwMzhjMzU5NDg0MDc1YjgzOGUwNjY5NWI3ZDQ5NiIsInZpZGVvaWQiOiIifQ.TCEOJ_mZN3UKkCpiRTaaObCWDXziNJ0G2UP8oEOC-TY/prod/NOV/cmaf-agr/out/NOV.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/vignette-logo-chaine-2e0861-7dfdee-0@3x.png" tvg-country="FR" group-title="TF1PLUS",RED BULL TV
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/cF6Zkcr98yVzB5Rb.m3u8
+https://alive-rdb-hls-ssai.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNDYuNzAuMTk0LjQwIiwiY21jZCI6IiIsImV4cCI6MTc5ODUwMDMxMCwiZ2lkIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJpYXQiOjE3OTg0ODU5MTAsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL1JEQi9jbWFmLWFnci9vdXQiLCJzdWIiOiJlNzIwMzhjMzU5NDg0MDc1YjgzOGUwNjY5NWI3ZDQ5NiIsInZpZGVvaWQiOiJiNzZmOGViNC1lNWVjLTQ2ZGQtYjg5OS04YjY0Njg5ZWJlNTMifQ.JwgO6V9kGpvt4tV4ErEmM4qgELKyVSp_lxz1HktLRJU/v1/partner/prd-redbulltv/0/adback/b76f8eb4-e5ec-46dd-b899-8b64689ebe53/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine_dna-3ab0c5-97c3f1-0@3x.png" tvg-country="FR" group-title="TF1PLUS",DEMAIN NOUS APPARTIENT [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/l1ZdcrVRiAV3AucX.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/1C2NMMpqpX22Crn9.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine_itc-c597ea-344cde-0@3x.png" tvg-country="FR" group-title="TF1PLUS",ICI TOUT COMMENCE [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/jKhn2rA5LANfRuD.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/cRiEpEZKEerHObeK.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine_pblv-36105b-38b1a9-0@3x.png" tvg-country="FR" group-title="TF1PLUS",PLUS BELLE LA VIE [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/6Z7UpJvAtCZlAgtI.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/791jn7NFQrySCZ6j.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-c2c7de-ef601b-0@3x.png" tvg-country="FR" group-title="TF1PLUS",COMÉDIE FICTION [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/VzF2q8thc7xG9Ayy.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/Vxr8Y26HfdWndiZ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-0d4110-5ff137-0@3x.png" tvg-country="FR" group-title="TF1PLUS",PAS DE SECRET ENTRE NOUS [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/4BUTUZ5IrJt071fP.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/pdzIrRiTX8ALJBMy.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-371b4d-4d7da3-0@3x.png" tvg-country="FR" group-title="TF1PLUS",CHANTE ! [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/fW6GAROtkZQ4cNcJ.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/mOUUoljGl6RCF8nq.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-960c76-d09a88-0@3x.png" tvg-country="FR" group-title="TF1PLUS",SOUS LE SOLEIL [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/Cfc7YX6P69w8fpHd.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/nkIYNPvTfvHIvx.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-foudre-0decfb-740fbd-0@3x.png" tvg-country="FR" group-title="TF1PLUS",FOUDRE [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/EmjiXGNe3ZjkCP3d.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/Y4AR6ioiIbMKBpR1.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-camping-paradis-e83290-e0910b-0@3x.png" tvg-country="FR" group-title="TF1PLUS",CAMPING PARADIS [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/wTsqScppIFiXnQU.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/fhtiMEkwj6ougLe.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine_lbr-0a833f-37c3e7-0@3x.png" tvg-country="FR" group-title="TF1PLUS",LES BRACELETS ROUGES [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/qtDzlxKEESh3qgUe.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/qAqzcONvhS50WXo7.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-alice-nevers-0451f1-686ee2-0@3x.png" tvg-country="FR" group-title="TF1PLUS",ALICE NEVERS [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/YCm5Hu3Z8ZFdxn8.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/ZyJzAiVHz4k8tiqx.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-0459fa-580b38-0@3x.png" tvg-country="FR" group-title="TF1PLUS",LE DESTIN DE LISA TV [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/DXn2UyNJhx3V6FZ.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/ZIejz2ACnpLAl8Rj.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-mamans-et-celebres-b0e78f-a3c532-0@3x.png" tvg-country="FR" group-title="TF1PLUS",MAMANS & CÉLÈBRES TV [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/pRKUysnRuQddYOXb.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/RJJyob0xgA5bjpff.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-99432b-475c46-0@3x.png" tvg-country="FR" group-title="TF1PLUS",STAR ACADEMY TV [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/PbC6Xyxa75Q5a9iK.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/UXnsOM6unzVGQRd.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-stream_dals-cef0f9-cb74d2-0@3x.png" tvg-country="FR" group-title="TF1PLUS",DANSE AVEC LES STARS TV [720p-tf1.fr]
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/KaWHrLzFh3incwp.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-165684-6d3792-0@3x.png" tvg-country="FR" group-title="TF1PLUS",LOLYWOOD TV [720p-tf1.fr]
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/eHGgEB74vZ9jrf.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-les-plus-belles-vacances-7154d5-d66cad-0@3x.png" tvg-country="FR" group-title="TF1PLUS",LES PLUS BELLES VACANCES [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/Fr8oOvCN803ztQb.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/eJoJoIaLn2X1XZK3.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-mask-singer-57b73b-404787-0@3x.png" tvg-country="FR" group-title="TF1PLUS",MASK SINGER [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/ApKkPfFHmQEPVLEU.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/eHYxizZ7JrPSwlN8.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-super-nanny-86e3c9-bb2632-0@3x.png" tvg-country="FR" group-title="TF1PLUS",SUPER NANNY [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/qEKoCABPYGXYE9Il.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/7ApjjihuxFtfml8.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-babyboom-ddea8c-95510d-0@3x.png" tvg-country="FR" group-title="TF1PLUS",BABY BOOM [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/vnY6oZcEKnQMGG8F.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/tkCEyrCOwZ55Qcm4.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-b6b3e2-34c903-0@3x.png" tvg-country="FR" group-title="TF1PLUS",LES ENFOIRÉS  [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/b6PO9KxHO6yTVL2n.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/PZw3ju8uOquvKii.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-9ab8f5-08064c-779091-0@3x.png" tvg-country="FR" group-title="TF1PLUS",LES RESTOS DU CŒUR [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/i7Gt8wqQvjJUdJv3.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/X9jPjdnquzZHVKWB.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-robocar-e4bb28-3f1b6b-0@3x.png" tvg-country="FR" group-title="TF1PLUS",MIGHTY EXPRESS [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/3dzNKZAocSxI63d.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/UK4IimNrB3Xh3nf.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-f4e1d8-8f250e-0@3x.png" tvg-country="FR" group-title="TF1PLUS",LES TÉLÉFILMS DE NOËL [720p-tf1.fr]
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/tfz4m1cBv5jMpF4T.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-les-mysteres-de-lamour-e63842-990843-0@3x.png" tvg-country="FR" group-title="TF1PLUS",LES MYSTÈRES DE L'AMOUR [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/lPRemVjpPHODIZh.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/VzGcx4Xt6I202zun.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-famille-nombreuse-xxl-accb7a-0e402c-0@3x.png" tvg-country="FR" group-title="TF1PLUS",FAMILLES NOMBREUSES LA VIE XXL [720p-tf1.fr]
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/HWInqKd05fr4/ojsqo8ThNAh7y0ZM.m3u8
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/VH8cv8jVE49M/J6HyYGbmPdxHUI.m3u8
 
 #EQUIDIA (28)
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tM9y14c.png" tvg-country="FR" group-title="EQUIDIA",LE GRAND DIRECT [1080p-equidia.fr]
