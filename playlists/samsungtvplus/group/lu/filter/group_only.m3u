@@ -1,5 +1,5 @@
 #EXTM3U
-# Generated on: 29/12/2026 06:26:07 CET+0100
+# Generated on: 29/12/2026 18:27:49 CET+0100
 #TOTAL: 69
 
 #Action (3)
@@ -22,11 +22,9 @@ https://jmp2.uk/stvp-LU2600002M8
 #EXTINF:-1 group-title="Comedy",Conan O'Brien TV
 https://jmp2.uk/stvp-LU3100003AK
 
-#Comédies (1)
-#EXTINF:-1 group-title="Comédies",Brat TV
+#Divertissement (10)
+#EXTINF:-1 group-title="Divertissement",Brat TV
 https://jmp2.uk/stvp-LUBB70000731
-
-#Divertissement (9)
 #EXTINF:-1 group-title="Divertissement",Les Anges
 https://jmp2.uk/stvp-LU2500003ST
 #EXTINF:-1 group-title="Divertissement",Qui veut gagner des millions
@@ -46,15 +44,19 @@ https://jmp2.uk/stvp-LUBB700009NS
 #EXTINF:-1 group-title="Divertissement",MyTime Movie Network
 https://jmp2.uk/stvp-LUBB700003LI
 
+#Documentaires (1)
+#EXTINF:-1 group-title="Documentaires",Metal.Rocks
+https://jmp2.uk/stvp-LU12000011C
+
 #Documentary (4)
 #EXTINF:-1 group-title="Documentary",Destination Nature
 https://jmp2.uk/stvp-LUBD5100001J6
 #EXTINF:-1 group-title="Documentary",Space Live
 https://jmp2.uk/stvp-LU800001NG
-#EXTINF:-1 group-title="Documentary",Journy TV
-https://jmp2.uk/stvp-LUBC3900005XK
 #EXTINF:-1 group-title="Documentary",Ocean Vibes
 https://jmp2.uk/stvp-LU2100003A0
+#EXTINF:-1 group-title="Documentary",Island Vibes
+https://jmp2.uk/stvp-LU2100002RP
 
 #Drama (6)
 #EXTINF:-1 group-title="Drama",Confessions Intimes
@@ -70,7 +72,7 @@ https://jmp2.uk/stvp-LU3800002SK
 #EXTINF:-1 group-title="Drama",Shark TV
 https://jmp2.uk/stvp-LU2900001FV
 
-#Entertainment (20)
+#Entertainment (19)
 #EXTINF:-1 group-title="Entertainment",BFM TV
 https://jmp2.uk/stvp-LU4300002X8
 #EXTINF:-1 group-title="Entertainment",RMC Life
@@ -97,8 +99,6 @@ https://jmp2.uk/stvp-LU21000018F
 https://jmp2.uk/stvp-LU2100005BL
 #EXTINF:-1 group-title="Entertainment",Winter Vibes
 https://jmp2.uk/stvp-LU2100006UW
-#EXTINF:-1 group-title="Entertainment",Island Vibes
-https://jmp2.uk/stvp-LU2100002RP
 #EXTINF:-1 group-title="Entertainment",Fireplace Vibes
 https://jmp2.uk/stvp-LU2200001EO
 #EXTINF:-1 group-title="Entertainment",Pocoyo
@@ -112,9 +112,7 @@ https://jmp2.uk/stvp-LU4100003BI
 #EXTINF:-1 group-title="Entertainment",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-LU4100004NB
 
-#Musique (2)
-#EXTINF:-1 group-title="Musique",Metal.Rocks
-https://jmp2.uk/stvp-LU12000011C
+#Musique (1)
 #EXTINF:-1 group-title="Musique",ELEVN
 https://jmp2.uk/stvp-LU7000016R
 
@@ -166,7 +164,9 @@ https://jmp2.uk/stvp-LU28000026D
 #EXTINF:-1 group-title="TV Plus",Antiques Roadshow
 https://jmp2.uk/stvp-LU4200001FJ
 
-#Travel (1)
+#Travel (2)
+#EXTINF:-1 group-title="Travel",Journy TV
+https://jmp2.uk/stvp-LUBC3900005XK
 #EXTINF:-1 group-title="Travel",Rainy Day Vibes
 https://jmp2.uk/stvp-LU2100004SA
 

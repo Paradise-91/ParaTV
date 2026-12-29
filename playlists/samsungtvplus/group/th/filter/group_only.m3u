@@ -1,12 +1,16 @@
 #EXTM3U
-# Generated on: 29/12/2026 06:26:07 CET+0100
+# Generated on: 29/12/2026 18:27:49 CET+0100
 #TOTAL: 91
 
-#Action (2)
+#Action (4)
 #EXTINF:-1 group-title="Action",Fear Factor
 https://jmp2.uk/stvp-TH3500001JS
 #EXTINF:-1 group-title="Action",Animax
 https://jmp2.uk/stvp-TH1300017HT
+#EXTINF:-1 group-title="Action",SIP SUM Movies
+https://jmp2.uk/stvp-TH5000004TG
+#EXTINF:-1 group-title="Action",Free Movies
+https://jmp2.uk/stvp-TH6000022S
 
 #Comedy (2)
 #EXTINF:-1 group-title="Comedy",Mr Bean Animated
@@ -14,7 +18,7 @@ https://jmp2.uk/stvp-TH3900003JA
 #EXTINF:-1 group-title="Comedy",Hot Ones
 https://jmp2.uk/stvp-TH270002283
 
-#Documentary (10)
+#Documentary (9)
 #EXTINF:-1 group-title="Documentary",KCM
 https://jmp2.uk/stvp-TH1300015GW
 #EXTINF:-1 group-title="Documentary",Don't Tell The Bride
@@ -29,24 +33,24 @@ https://jmp2.uk/stvp-TH2700020WW
 https://jmp2.uk/stvp-TH2700019DL
 #EXTINF:-1 group-title="Documentary",Real Crime
 https://jmp2.uk/stvp-TH2700018P9
-#EXTINF:-1 group-title="Documentary",Unsolved Mysteries
-https://jmp2.uk/stvp-TH2700023Z3
 #EXTINF:-1 group-title="Documentary",Dr G: Medical Examiner
 https://jmp2.uk/stvp-TH27000215G
 #EXTINF:-1 group-title="Documentary",Ocean Vibes
 https://jmp2.uk/stvp-TH3400002B6
 
-#Drama (4)
+#Drama (3)
 #EXTINF:-1 group-title="Drama",Action Hollywood Movies
 https://jmp2.uk/stvp-TH4300001ZU
-#EXTINF:-1 group-title="Drama",RCM
-https://jmp2.uk/stvp-TH4100010X0
 #EXTINF:-1 group-title="Drama",Samurai vs Ninja
 https://jmp2.uk/stvp-TH2100008S1
 #EXTINF:-1 group-title="Drama",Zee One HD
 https://jmp2.uk/stvp-TH41000164J
 
-#Entertainment (23)
+#Entertainment (24)
+#EXTINF:-1 group-title="Entertainment",Unsolved Mysteries
+https://jmp2.uk/stvp-TH2700023Z3
+#EXTINF:-1 group-title="Entertainment",RCM
+https://jmp2.uk/stvp-TH4100010X0
 #EXTINF:-1 group-title="Entertainment",Thairath TV
 https://jmp2.uk/stvp-TH3600012W7
 #EXTINF:-1 group-title="Entertainment",Undercover Boss
@@ -79,8 +83,6 @@ https://jmp2.uk/stvp-TH1300006N8
 https://jmp2.uk/stvp-TH4200001CH
 #EXTINF:-1 group-title="Entertainment",ตระกูลเป่า
 https://jmp2.uk/stvp-TH24000016A
-#EXTINF:-1 group-title="Entertainment",Unbeaten
-https://jmp2.uk/stvp-TH600003JI
 #EXTINF:-1 group-title="Entertainment",Aniplus
 https://jmp2.uk/stvp-TH2600003TN
 #EXTINF:-1 group-title="Entertainment",Wild Stuff
@@ -146,10 +148,6 @@ https://jmp2.uk/stvp-TH1300019OG
 #EXTINF:-1 group-title="Music",Stingray SPA
 https://jmp2.uk/stvp-TH13000047A
 
-#Mystery (1)
-#EXTINF:-1 group-title="Mystery",SIP SUM Movies
-https://jmp2.uk/stvp-TH5000004TG
-
 #News (8)
 #EXTINF:-1 group-title="News",CNA International
 https://jmp2.uk/stvp-TH3600009GL
@@ -168,7 +166,9 @@ https://jmp2.uk/stvp-TH2100007F4
 #EXTINF:-1 group-title="News",France 24
 https://jmp2.uk/stvp-TH2800001AE
 
-#Reality (8)
+#Reality (9)
+#EXTINF:-1 group-title="Reality",Unbeaten
+https://jmp2.uk/stvp-TH600003JI
 #EXTINF:-1 group-title="Reality",Deal or No Deal
 https://jmp2.uk/stvp-TH39000040Z
 #EXTINF:-1 group-title="Reality",Survivor
@@ -211,7 +211,3 @@ https://jmp2.uk/stvp-TH2100003JO
 #TV Plus (1)
 #EXTINF:-1 group-title="TV Plus",Time2Rlx
 https://jmp2.uk/stvp-TH36000049G
-
-#Thriller (1)
-#EXTINF:-1 group-title="Thriller",Free Movies
-https://jmp2.uk/stvp-TH6000022S

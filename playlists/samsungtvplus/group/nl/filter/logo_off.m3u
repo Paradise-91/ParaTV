@@ -1,20 +1,24 @@
 #EXTM3U
-# Generated on: 29/12/2026 06:26:07 CET+0100
-#TOTAL: 173
+# Generated on: 29/12/2026 18:27:49 CET+0100
+#TOTAL: 174
 
-#Action (2)
+#Action (3)
 #EXTINF:-1 tvg-chno="4150" tvg-id="NL1200003M6" tvg-country="NL" group-title="Action",4150. Dragonball Z
 https://jmp2.uk/stvp-NL1200003M6
 #EXTINF:-1 tvg-chno="4151" tvg-id="NLBC11000034H" tvg-country="NL" group-title="Action",4151. Grjngo - Western Movies
 https://jmp2.uk/stvp-NLBC11000034H
+#EXTINF:-1 tvg-chno="4160" tvg-id="NL26000021W" tvg-country="NL" group-title="Action",4160. Actiefilms - Rakuten TV
+https://jmp2.uk/stvp-NL26000021W
 
 #Animated (1)
 #EXTINF:-1 tvg-chno="4152" tvg-id="NL2100002P4" tvg-country="NL" group-title="Animated",4152. Barbie & Friends
 https://jmp2.uk/stvp-NL2100002P4
 
-#Comedy (10)
-#EXTINF:-1 tvg-chno="4153" tvg-id="NL3700001QD" tvg-country="NL" group-title="Comedy",4153. Festive Hub
-https://jmp2.uk/stvp-NL3700001QD
+#Art (1)
+#EXTINF:-1 tvg-chno="4321" tvg-id="NLBB700001FT" tvg-country="NL" group-title="Art",4321. Deluxe Lounge HD
+https://jmp2.uk/stvp-NLBB700001FT
+
+#Comedy (7)
 #EXTINF:-1 tvg-chno="4154" tvg-id="NL300001O3" tvg-country="NL" group-title="Comedy",4154. Conan O'Brien TV
 https://jmp2.uk/stvp-NL300001O3
 #EXTINF:-1 tvg-chno="4155" tvg-id="NLBD3100001OH" tvg-country="NL" group-title="Comedy",4155. Comedy Station
@@ -25,20 +29,16 @@ https://jmp2.uk/stvp-NLBC1100011NB
 https://jmp2.uk/stvp-NLBB6000110E
 #EXTINF:-1 tvg-chno="4158" tvg-id="NLBB600014S4" tvg-country="NL" group-title="Comedy",4158. FailArmy
 https://jmp2.uk/stvp-NLBB600014S4
-#EXTINF:-1 tvg-chno="4159" tvg-id="NL26000045A" tvg-country="NL" group-title="Comedy",4159. Top Films - Rakuten TV
-https://jmp2.uk/stvp-NL26000045A
-#EXTINF:-1 tvg-chno="4160" tvg-id="NL26000021W" tvg-country="NL" group-title="Comedy",4160. Actiefilms - Rakuten TV
-https://jmp2.uk/stvp-NL26000021W
-#EXTINF:-1 tvg-chno="4161" tvg-id="NL26000093B" tvg-country="NL" group-title="Comedy",4161. Dramafilms - Rakuten TV
-https://jmp2.uk/stvp-NL26000093B
-#EXTINF:-1 tvg-chno="4162" tvg-id="NL2600007EW" tvg-country="NL" group-title="Comedy",4162. Komedie - Rakuten TV
-https://jmp2.uk/stvp-NL2600007EW
+#EXTINF:-1 tvg-chno="4197" tvg-id="NL2600005ZL" tvg-country="NL" group-title="Comedy",4197. 100% Kerstmis - Rakuten TV
+https://jmp2.uk/stvp-NL2600005ZL
+#EXTINF:-1 tvg-chno="4200" tvg-id="NL26000031L" tvg-country="NL" group-title="Comedy",4200. Romantiek - Rakuten TV
+https://jmp2.uk/stvp-NL26000031L
 
 #Cooking (1)
 #EXTINF:-1 tvg-chno="4163" tvg-id="NLBD25000046H" tvg-country="NL" group-title="Cooking",4163. proef njam!
 https://jmp2.uk/stvp-NLBD25000046H
 
-#Documentaires (16)
+#Documentaires (17)
 #EXTINF:-1 tvg-chno="4164" tvg-id="NLBC4700002A3" tvg-country="NL" group-title="Documentaires",4164. Don't Tell the Bride
 https://jmp2.uk/stvp-NLBC4700002A3
 #EXTINF:-1 tvg-chno="4165" tvg-id="NLBD700005LM" tvg-country="NL" group-title="Documentaires",4165. Love Pets
@@ -47,8 +47,6 @@ https://jmp2.uk/stvp-NLBD700005LM
 https://jmp2.uk/stvp-NLBD47000032T
 #EXTINF:-1 tvg-chno="4167" tvg-id="NLBC47000032B" tvg-country="NL" group-title="Documentaires",4167. Real Crime
 https://jmp2.uk/stvp-NLBC47000032B
-#EXTINF:-1 tvg-chno="4168" tvg-id="NLBC1700002UO" tvg-country="NL" group-title="Documentaires",4168. The Wicked Tuna Channel
-https://jmp2.uk/stvp-NLBC1700002UO
 #EXTINF:-1 tvg-chno="4169" tvg-id="NLBD47000028H" tvg-country="NL" group-title="Documentaires",4169. MagellanTV Wildest
 https://jmp2.uk/stvp-NLBD47000028H
 #EXTINF:-1 tvg-chno="4170" tvg-id="NLBB600029N5" tvg-country="NL" group-title="Documentaires",4170. Wonder
@@ -71,14 +69,16 @@ https://jmp2.uk/stvp-NLBB16000059V
 https://jmp2.uk/stvp-NLBD700004DF
 #EXTINF:-1 tvg-chno="4179" tvg-id="NLBD500001G9" tvg-country="NL" group-title="Documentaires",4179. Real Wild
 https://jmp2.uk/stvp-NLBD500001G9
+#EXTINF:-1 tvg-chno="4248" tvg-id="NLBC3300002QZ" tvg-country="NL" group-title="Documentaires",4248. Trailers
+https://jmp2.uk/stvp-NLBC3300002QZ
+#EXTINF:-1 tvg-chno="4283" tvg-id="NL120000463" tvg-country="NL" group-title="Documentaires",4283. Metal.Rocks
+https://jmp2.uk/stvp-NL120000463
 
 #Documentary (10)
 #EXTINF:-1 tvg-chno="4180" tvg-id="NLBD3100002B2" tvg-country="NL" group-title="Documentary",4180. Royalworld - Adel & Dynastieën
 https://jmp2.uk/stvp-NLBD3100002B2
 #EXTINF:-1 tvg-chno="4181" tvg-id="NLBD1000005VT" tvg-country="NL" group-title="Documentary",4181. Autentic History
 https://jmp2.uk/stvp-NLBD1000005VT
-#EXTINF:-1 tvg-chno="4182" tvg-id="NL2600008DA" tvg-country="NL" group-title="Documentary",4182. Documentaires - Rakuten TV
-https://jmp2.uk/stvp-NL2600008DA
 #EXTINF:-1 tvg-chno="4183" tvg-id="NLBB5000001Q6" tvg-country="NL" group-title="Documentary",4183. Wild Planet
 https://jmp2.uk/stvp-NLBB5000001Q6
 #EXTINF:-1 tvg-chno="4184" tvg-id="NL3100004M3" tvg-country="NL" group-title="Documentary",4184. Terra Mater WILD
@@ -87,14 +87,24 @@ https://jmp2.uk/stvp-NL3100004M3
 https://jmp2.uk/stvp-NL8000015R
 #EXTINF:-1 tvg-chno="4186" tvg-id="NLBD1400002J2" tvg-country="NL" group-title="Documentary",4186. Autentic Travel
 https://jmp2.uk/stvp-NLBD1400002J2
-#EXTINF:-1 tvg-chno="4187" tvg-id="NLBB4900001BC" tvg-country="NL" group-title="Documentary",4187. Journy TV
-https://jmp2.uk/stvp-NLBB4900001BC
 #EXTINF:-1 tvg-chno="4188" tvg-id="NL18000053X" tvg-country="NL" group-title="Documentary",4188. Ocean Vibes
 https://jmp2.uk/stvp-NL18000053X
 #EXTINF:-1 tvg-chno="4189" tvg-id="NL1800002NO" tvg-country="NL" group-title="Documentary",4189. Real Emergency
 https://jmp2.uk/stvp-NL1800002NO
+#EXTINF:-1 tvg-chno="4229" tvg-id="NLBD1000004KE" tvg-country="NL" group-title="Documentary",4229. Adventure Earth
+https://jmp2.uk/stvp-NLBD1000004KE
+#EXTINF:-1 tvg-chno="4244" tvg-id="NL1800004M3" tvg-country="NL" group-title="Documentary",4244. Island Vibes
+https://jmp2.uk/stvp-NL1800004M3
 
-#Drama (14)
+#Drama (16)
+#EXTINF:-1 tvg-chno="4153" tvg-id="NL3700001QD" tvg-country="NL" group-title="Drama",4153. Festive Hub
+https://jmp2.uk/stvp-NL3700001QD
+#EXTINF:-1 tvg-chno="4159" tvg-id="NL26000045A" tvg-country="NL" group-title="Drama",4159. Top Films - Rakuten TV
+https://jmp2.uk/stvp-NL26000045A
+#EXTINF:-1 tvg-chno="4161" tvg-id="NL26000093B" tvg-country="NL" group-title="Drama",4161. Dramafilms - Rakuten TV
+https://jmp2.uk/stvp-NL26000093B
+#EXTINF:-1 tvg-chno="4182" tvg-id="NL2600008DA" tvg-country="NL" group-title="Drama",4182. Documentaires - Rakuten TV
+https://jmp2.uk/stvp-NL2600008DA
 #EXTINF:-1 tvg-chno="4190" tvg-id="NL2100001CD" tvg-country="NL" group-title="Drama",4190. BBC Drama
 https://jmp2.uk/stvp-NL2100001CD
 #EXTINF:-1 tvg-chno="4191" tvg-id="NLBD180000589" tvg-country="NL" group-title="Drama",4191. Zee One
@@ -109,22 +119,20 @@ https://jmp2.uk/stvp-NL20002700
 https://jmp2.uk/stvp-NL2600006FP
 #EXTINF:-1 tvg-chno="4196" tvg-id="NL18000077V" tvg-country="NL" group-title="Drama",4196. The Boat Show
 https://jmp2.uk/stvp-NL18000077V
-#EXTINF:-1 tvg-chno="4197" tvg-id="NL2600005ZL" tvg-country="NL" group-title="Drama",4197. 100% Kerstmis - Rakuten TV
-https://jmp2.uk/stvp-NL2600005ZL
-#EXTINF:-1 tvg-chno="4198" tvg-id="NLBD3200001XC" tvg-country="NL" group-title="Drama",4198. Wedo Movies
-https://jmp2.uk/stvp-NLBD3200001XC
-#EXTINF:-1 tvg-chno="4199" tvg-id="NL1900008L0" tvg-country="NL" group-title="Drama",4199. HY Star Movies
-https://jmp2.uk/stvp-NL1900008L0
-#EXTINF:-1 tvg-chno="4200" tvg-id="NL26000031L" tvg-country="NL" group-title="Drama",4200. Romantiek - Rakuten TV
-https://jmp2.uk/stvp-NL26000031L
 #EXTINF:-1 tvg-chno="4201" tvg-id="NLBD2300001K7" tvg-country="NL" group-title="Drama",4201. Action Hollywood Movies
 https://jmp2.uk/stvp-NLBD2300001K7
 #EXTINF:-1 tvg-chno="4202" tvg-id="NL3800003ZB" tvg-country="NL" group-title="Drama",4202. Eastenders
 https://jmp2.uk/stvp-NL3800003ZB
 #EXTINF:-1 tvg-chno="4203" tvg-id="NL4200002ZF" tvg-country="NL" group-title="Drama",4203. Doctor Who
 https://jmp2.uk/stvp-NL4200002ZF
+#EXTINF:-1 tvg-chno="4262" tvg-id="NL36000018Q" tvg-country="NL" group-title="Drama",4262. Youlook Film Hits Action
+https://jmp2.uk/stvp-NL36000018Q
+#EXTINF:-1 tvg-chno="4303" tvg-id="NLBD1800002BW" tvg-country="NL" group-title="Drama",4303. Sparkle Movies
+https://jmp2.uk/stvp-NLBD1800002BW
 
-#Entertainment (49)
+#Entertainment (46)
+#EXTINF:-1 tvg-chno="4198" tvg-id="NLBD3200001XC" tvg-country="NL" group-title="Entertainment",4198. Wedo Movies
+https://jmp2.uk/stvp-NLBD3200001XC
 #EXTINF:-1 tvg-chno="4204" tvg-id="NLBD1400001W6" tvg-country="NL" group-title="Entertainment",4204. Homes Under the Hammer
 https://jmp2.uk/stvp-NLBD1400001W6
 #EXTINF:-1 tvg-chno="4205" tvg-id="NL500004O9" tvg-country="NL" group-title="Entertainment",4205. Project Runway
@@ -171,12 +179,8 @@ https://jmp2.uk/stvp-NL27000054U
 https://jmp2.uk/stvp-NL27000011O
 #EXTINF:-1 tvg-chno="4226" tvg-id="NL3700004ME" tvg-country="NL" group-title="Entertainment",4226. Modern Marvels
 https://jmp2.uk/stvp-NL3700004ME
-#EXTINF:-1 tvg-chno="4227" tvg-id="NLBB600025ZA" tvg-country="NL" group-title="Entertainment",4227. IRONBOAR
-https://jmp2.uk/stvp-NLBB600025ZA
 #EXTINF:-1 tvg-chno="4228" tvg-id="NLBB600026BQ" tvg-country="NL" group-title="Entertainment",4228. INWONDER
 https://jmp2.uk/stvp-NLBB600026BQ
-#EXTINF:-1 tvg-chno="4229" tvg-id="NLBD1000004KE" tvg-country="NL" group-title="Entertainment",4229. Adventure Earth
-https://jmp2.uk/stvp-NLBD1000004KE
 #EXTINF:-1 tvg-chno="4230" tvg-id="NLBB1600004M9" tvg-country="NL" group-title="Entertainment",4230. INWILD
 https://jmp2.uk/stvp-NLBB1600004M9
 #EXTINF:-1 tvg-chno="4231" tvg-id="NLBC1700003BE" tvg-country="NL" group-title="Entertainment",4231. Xplore
@@ -193,8 +197,6 @@ https://jmp2.uk/stvp-NL2600010ZG
 https://jmp2.uk/stvp-NL38000043I
 #EXTINF:-1 tvg-chno="4237" tvg-id="NL310000564" tvg-country="NL" group-title="Entertainment",4237. Autoblog
 https://jmp2.uk/stvp-NL310000564
-#EXTINF:-1 tvg-chno="4238" tvg-id="NLBD2900001OO" tvg-country="NL" group-title="Entertainment",4238. World Poker Tour
-https://jmp2.uk/stvp-NLBD2900001OO
 #EXTINF:-1 tvg-chno="4239" tvg-id="NLBB39000047N" tvg-country="NL" group-title="Entertainment",4239. Movie Music by Stingray
 https://jmp2.uk/stvp-NLBB39000047N
 #EXTINF:-1 tvg-chno="4240" tvg-id="NL25000011P" tvg-country="NL" group-title="Entertainment",4240. Cool Summer Channel
@@ -205,28 +207,26 @@ https://jmp2.uk/stvp-NL1900005XC
 https://jmp2.uk/stvp-NL1900006E2
 #EXTINF:-1 tvg-chno="4243" tvg-id="NL1800006Q6" tvg-country="NL" group-title="Entertainment",4243. Winter Vibes
 https://jmp2.uk/stvp-NL1800006Q6
-#EXTINF:-1 tvg-chno="4244" tvg-id="NL1800004M3" tvg-country="NL" group-title="Entertainment",4244. Island Vibes
-https://jmp2.uk/stvp-NL1800004M3
 #EXTINF:-1 tvg-chno="4245" tvg-id="NL2200001VE" tvg-country="NL" group-title="Entertainment",4245. Fireplace Vibes
 https://jmp2.uk/stvp-NL2200001VE
 #EXTINF:-1 tvg-chno="4246" tvg-id="NLBC1100005W1" tvg-country="NL" group-title="Entertainment",4246. Bigtime - Free Movies
 https://jmp2.uk/stvp-NLBC1100005W1
 #EXTINF:-1 tvg-chno="4247" tvg-id="NL35000012F" tvg-country="NL" group-title="Entertainment",4247. Youlook Film Hits
 https://jmp2.uk/stvp-NL35000012F
-#EXTINF:-1 tvg-chno="4248" tvg-id="NLBC3300002QZ" tvg-country="NL" group-title="Entertainment",4248. Trailers
-https://jmp2.uk/stvp-NLBC3300002QZ
-#EXTINF:-1 tvg-chno="4249" tvg-id="NL19000092P" tvg-country="NL" group-title="Entertainment",4249. Western Bound
-https://jmp2.uk/stvp-NL19000092P
 #EXTINF:-1 tvg-chno="4250" tvg-id="NLBC1100004RX" tvg-country="NL" group-title="Entertainment",4250. ARTFLIX - Movie Classics
 https://jmp2.uk/stvp-NLBC1100004RX
 #EXTINF:-1 tvg-chno="4251" tvg-id="NL4100003LQ" tvg-country="NL" group-title="Entertainment",4251. Christmas Vibes
 https://jmp2.uk/stvp-NL4100003LQ
 #EXTINF:-1 tvg-chno="4252" tvg-id="NL41000042F" tvg-country="NL" group-title="Entertainment",4252. Holiday Fireplace Vibes
 https://jmp2.uk/stvp-NL41000042F
+#EXTINF:-1 tvg-chno="4297" tvg-id="NL33000026J" tvg-country="NL" group-title="Entertainment",4297. De Bondgenoten
+https://jmp2.uk/stvp-NL33000026J
+#EXTINF:-1 tvg-chno="5397" tvg-id="NL1400002HA" tvg-country="NL" group-title="Entertainment",5397. CURIOSITY Now
+https://jmp2.uk/stvp-NL1400002HA
 
-#Golf (1)
-#EXTINF:-1 tvg-chno="4253" tvg-id="NL300013J8" tvg-country="NL" group-title="Golf",4253. PGA Tour
-https://jmp2.uk/stvp-NL300013J8
+#Geschiednis (1)
+#EXTINF:-1 tvg-chno="4302" tvg-id="NL4300002JI" tvg-country="NL" group-title="Geschiednis",4302. Youlook Western
+https://jmp2.uk/stvp-NL4300002JI
 
 #Kids (5)
 #EXTINF:-1 tvg-chno="4254" tvg-id="NLBB4900003KU" tvg-country="NL" group-title="Kids",4254. MojiTV
@@ -249,10 +249,6 @@ https://jmp2.uk/stvp-NL7000013T
 https://jmp2.uk/stvp-NLBB16000073H
 #EXTINF:-1 tvg-chno="4261" tvg-id="NL900001RW" tvg-country="NL" group-title="Komedie",4261. Mr Bean Animated
 https://jmp2.uk/stvp-NL900001RW
-
-#Misdaad (1)
-#EXTINF:-1 tvg-chno="4262" tvg-id="NL36000018Q" tvg-country="NL" group-title="Misdaad",4262. Youlook Film Hits Action
-https://jmp2.uk/stvp-NL36000018Q
 
 #Music (11)
 #EXTINF:-1 tvg-chno="4263" tvg-id="NL31000088P" tvg-country="NL" group-title="Music",4263. TMF
@@ -278,7 +274,7 @@ https://jmp2.uk/stvp-NL330000584
 #EXTINF:-1 tvg-chno="4273" tvg-id="NL440000212" tvg-country="NL" group-title="Music",4273. 100% NL Clips
 https://jmp2.uk/stvp-NL440000212
 
-#Muziek (11)
+#Muziek (10)
 #EXTINF:-1 tvg-chno="4274" tvg-id="NLBD500003FT" tvg-country="NL" group-title="Muziek",4274. XITE Hits
 https://jmp2.uk/stvp-NLBD500003FT
 #EXTINF:-1 tvg-chno="4275" tvg-id="NLBD500002B7" tvg-country="NL" group-title="Muziek",4275. XITE Van Eigen Bodem
@@ -297,8 +293,6 @@ https://jmp2.uk/stvp-NLBD3600002CB
 https://jmp2.uk/stvp-NLBC3900002BG
 #EXTINF:-1 tvg-chno="4282" tvg-id="NLBC39000033B" tvg-country="NL" group-title="Muziek",4282. That's 90s00s
 https://jmp2.uk/stvp-NLBC39000033B
-#EXTINF:-1 tvg-chno="4283" tvg-id="NL120000463" tvg-country="NL" group-title="Muziek",4283. Metal.Rocks
-https://jmp2.uk/stvp-NL120000463
 #EXTINF:-1 tvg-chno="4284" tvg-id="NL700002P1" tvg-country="NL" group-title="Muziek",4284. ELEVN
 https://jmp2.uk/stvp-NL700002P1
 
@@ -324,15 +318,19 @@ https://jmp2.uk/stvp-NLBD36000018K
 #EXTINF:-1 tvg-chno="4293" tvg-id="NLBD4900001AR" tvg-country="NL" group-title="Nieuws",4293. Reuters
 https://jmp2.uk/stvp-NLBD4900001AR
 
-#Reality (9)
+#Reality (10)
+#EXTINF:-1 tvg-chno="4168" tvg-id="NLBC1700002UO" tvg-country="NL" group-title="Reality",4168. The Wicked Tuna Channel
+https://jmp2.uk/stvp-NLBC1700002UO
+#EXTINF:-1 tvg-chno="4227" tvg-id="NLBB600025ZA" tvg-country="NL" group-title="Reality",4227. IRONBOAR
+https://jmp2.uk/stvp-NLBB600025ZA
+#EXTINF:-1 tvg-chno="4249" tvg-id="NL19000092P" tvg-country="NL" group-title="Reality",4249. Western Bound
+https://jmp2.uk/stvp-NL19000092P
 #EXTINF:-1 tvg-chno="4294" tvg-id="NL2700004LJ" tvg-country="NL" group-title="Reality",4294. Ax Men
 https://jmp2.uk/stvp-NL2700004LJ
 #EXTINF:-1 tvg-chno="4295" tvg-id="NL3300009LC" tvg-country="NL" group-title="Reality",4295. Chateau Meiland
 https://jmp2.uk/stvp-NL3300009LC
 #EXTINF:-1 tvg-chno="4296" tvg-id="NL2700002KY" tvg-country="NL" group-title="Reality",4296. Duck Dynasty
 https://jmp2.uk/stvp-NL2700002KY
-#EXTINF:-1 tvg-chno="4297" tvg-id="NL33000026J" tvg-country="NL" group-title="Reality",4297. De Bondgenoten
-https://jmp2.uk/stvp-NL33000026J
 #EXTINF:-1 tvg-chno="4298" tvg-id="NL12000024G" tvg-country="NL" group-title="Reality",4298. Quantum Makers
 https://jmp2.uk/stvp-NL12000024G
 #EXTINF:-1 tvg-chno="4299" tvg-id="NL2000010W0" tvg-country="NL" group-title="Reality",4299. Ice Pilots
@@ -341,14 +339,16 @@ https://jmp2.uk/stvp-NL2000010W0
 https://jmp2.uk/stvp-NL270000339
 #EXTINF:-1 tvg-chno="4301" tvg-id="NL4000005RT" tvg-country="NL" group-title="Reality",4301. Graveyard Carz
 https://jmp2.uk/stvp-NL4000005RT
-#EXTINF:-1 tvg-chno="4302" tvg-id="NL4300002JI" tvg-country="NL" group-title="Reality",4302. Youlook Western
-https://jmp2.uk/stvp-NL4300002JI
 
-#Romance (1)
-#EXTINF:-1 tvg-chno="4303" tvg-id="NLBD1800002BW" tvg-country="NL" group-title="Romance",4303. Sparkle Movies
-https://jmp2.uk/stvp-NLBD1800002BW
+#Romance (2)
+#EXTINF:-1 tvg-chno="4162" tvg-id="NL2600007EW" tvg-country="NL" group-title="Romance",4162. Komedie - Rakuten TV
+https://jmp2.uk/stvp-NL2600007EW
+#EXTINF:-1 tvg-chno="4199" tvg-id="NL1900008L0" tvg-country="NL" group-title="Romance",4199. HY Star Movies
+https://jmp2.uk/stvp-NL1900008L0
 
-#Sport (7)
+#Sport (8)
+#EXTINF:-1 tvg-chno="4238" tvg-id="NLBD2900001OO" tvg-country="NL" group-title="Sport",4238. World Poker Tour
+https://jmp2.uk/stvp-NLBD2900001OO
 #EXTINF:-1 tvg-chno="4304" tvg-id="NLBB1600006X2" tvg-country="NL" group-title="Sport",4304. Tennis Channel
 https://jmp2.uk/stvp-NLBB1600006X2
 #EXTINF:-1 tvg-chno="4305" tvg-id="NL2000007QL" tvg-country="NL" group-title="Sport",4305. Tennis+
@@ -364,7 +364,9 @@ https://jmp2.uk/stvp-NL2400001GR
 #EXTINF:-1 tvg-chno="4310" tvg-id="NLBB600027H1" tvg-country="NL" group-title="Sport",4310. INTROUBLE
 https://jmp2.uk/stvp-NLBB600027H1
 
-#Sports (7)
+#Sports (9)
+#EXTINF:-1 tvg-chno="4253" tvg-id="NL300013J8" tvg-country="NL" group-title="Sports",4253. PGA Tour
+https://jmp2.uk/stvp-NL300013J8
 #EXTINF:-1 tvg-chno="4311" tvg-id="NLBD2300003R1" tvg-country="NL" group-title="Sports",4311. Red Bull TV
 https://jmp2.uk/stvp-NLBD2300003R1
 #EXTINF:-1 tvg-chno="4312" tvg-id="NL3300006RE" tvg-country="NL" group-title="Sports",4312. Voetbal International
@@ -379,6 +381,8 @@ https://jmp2.uk/stvp-NL5100003SV
 https://jmp2.uk/stvp-NLBB4900005YY
 #EXTINF:-1 tvg-chno="4317" tvg-id="NL1700005ZX" tvg-country="NL" group-title="Sports",4317. Manchester City
 https://jmp2.uk/stvp-NL1700005ZX
+#EXTINF:-1 tvg-chno="4320" tvg-id="NL1100001HM" tvg-country="NL" group-title="Sports",4320. The Diary of a CEO
+https://jmp2.uk/stvp-NL1100001HM
 
 #TV Plus (2)
 #EXTINF:-1 tvg-chno="4318" tvg-id="NL2800001PO" tvg-country="NL" group-title="TV Plus",4318. BBC Lifestyle
@@ -386,12 +390,8 @@ https://jmp2.uk/stvp-NL2800001PO
 #EXTINF:-1 tvg-chno="4319" tvg-id="NL4200001G5" tvg-country="NL" group-title="TV Plus",4319. Antiques Roadshow
 https://jmp2.uk/stvp-NL4200001G5
 
-#Talk (1)
-#EXTINF:-1 tvg-chno="4320" tvg-id="NL1100001HM" tvg-country="NL" group-title="Talk",4320. The Diary of a CEO
-https://jmp2.uk/stvp-NL1100001HM
-
 #Travel (2)
-#EXTINF:-1 tvg-chno="4321" tvg-id="NLBB700001FT" tvg-country="NL" group-title="Travel",4321. Deluxe Lounge HD
-https://jmp2.uk/stvp-NLBB700001FT
+#EXTINF:-1 tvg-chno="4187" tvg-id="NLBB4900001BC" tvg-country="NL" group-title="Travel",4187. Journy TV
+https://jmp2.uk/stvp-NLBB4900001BC
 #EXTINF:-1 tvg-chno="4322" tvg-id="NL18000034D" tvg-country="NL" group-title="Travel",4322. Rainy Day Vibes
 https://jmp2.uk/stvp-NL18000034D
