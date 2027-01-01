@@ -1,7 +1,7 @@
 #EXTM3U
-# Generated on: 01/01/2027 20:27:02 CET+0100
-# Total Channels: 900
-# Groups: BELGIQUE (1), CANALPLUS (7), EQUIDIA (28), FAST (13), FRANCE (48), FRANCE.TV (43), LEQUIPE.FR (4), NETPLUS.TV (115), RADIO (380), REDGE (16), RMC-BFM (24), SAMSUNGTVPLUSFR (185), SWITZERLAND (5), TF1PLUS (29), TV5MONDE (2)
+# Generated on: 01/01/2027 21:27:18 CET+0100
+# Total Channels: 902
+# Groups: BELGIQUE (1), CANALPLUS (7), EQUIDIA (28), FAST (13), FRANCE (48), FRANCE.TV (43), LEQUIPE.FR (4), NETPLUS.TV (115), RADIO (380), REDGE (16), RMC-BFM (24), SAMSUNGTVPLUSFR (185), SWITZERLAND (5), TF1PLUS (31), TV5MONDE (2)
 
 #FRANCE (48)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -312,7 +312,7 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/p
 #EXTINF:-1 tvg-chno="152" tvg-country="FR" group-title="FRANCE.TV",152. NOUVELLE-CALÉDONIE 1ÈRE [NOT 24/7][1080p-france.tv]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/nouvelle-caledonie-1ere-highest.m3u8
 
-#TF1PLUS (29)
+#TF1PLUS (31)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="200" tvg-country="FR" group-title="TF1PLUS",200. TF1
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/vPs8gNl4MhY/res/yYJH6ZV39WHBpHjY-highest.m3u8
@@ -374,31 +374,37 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/vPs8gNl4MhY/re
 #EXTINF:-1 tvg-chno="219" tvg-country="FR" group-title="TF1PLUS",219. DANSE AVEC LES STARS TV [720p-tf1.fr]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/vPs8gNl4MhY/res/IT9MS3nlXlnlZOAI-highest.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="220" tvg-country="FR" group-title="TF1PLUS",220. LES PLUS BELLES VACANCES [720p-tf1.fr]
+#EXTINF:-1 tvg-chno="220" tvg-country="FR" group-title="TF1PLUS",220. LOLYWOOD TV [720p-tf1.fr]
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/vPs8gNl4MhY/res/p3QnBK0C6Gus8vc-highest.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="221" tvg-country="FR" group-title="TF1PLUS",221. LES PLUS BELLES VACANCES [720p-tf1.fr]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/vPs8gNl4MhY/res/NFHJcQ6QOkQpXtTO-highest.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="221" tvg-country="FR" group-title="TF1PLUS",221. MASK SINGER [720p-tf1.fr]
+#EXTINF:-1 tvg-chno="222" tvg-country="FR" group-title="TF1PLUS",222. MASK SINGER [720p-tf1.fr]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/vPs8gNl4MhY/res/gP6k4shIxO2MgRFO-highest.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="222" tvg-country="FR" group-title="TF1PLUS",222. SUPER NANNY [720p-tf1.fr]
+#EXTINF:-1 tvg-chno="223" tvg-country="FR" group-title="TF1PLUS",223. SUPER NANNY [720p-tf1.fr]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/vPs8gNl4MhY/res/hywRo4heRmgZLxkG-highest.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="223" tvg-country="FR" group-title="TF1PLUS",223. BABY BOOM [720p-tf1.fr]
+#EXTINF:-1 tvg-chno="224" tvg-country="FR" group-title="TF1PLUS",224. BABY BOOM [720p-tf1.fr]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/vPs8gNl4MhY/res/IcgfhVRzpbHYoaT-highest.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="224" tvg-country="FR" group-title="TF1PLUS",224. LES ENFOIRÉS  [720p-tf1.fr]
+#EXTINF:-1 tvg-chno="225" tvg-country="FR" group-title="TF1PLUS",225. LES ENFOIRÉS  [720p-tf1.fr]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/vPs8gNl4MhY/res/4m6vP7LLbBehJdx-highest.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="225" tvg-country="FR" group-title="TF1PLUS",225. LES RESTOS DU CŒUR [720p-tf1.fr]
+#EXTINF:-1 tvg-chno="226" tvg-country="FR" group-title="TF1PLUS",226. LES RESTOS DU CŒUR [720p-tf1.fr]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/vPs8gNl4MhY/res/2AhEl00HZXEG5Qj-highest.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="226" tvg-country="FR" group-title="TF1PLUS",226. MIGHTY EXPRESS [720p-tf1.fr]
+#EXTINF:-1 tvg-chno="227" tvg-country="FR" group-title="TF1PLUS",227. MIGHTY EXPRESS [720p-tf1.fr]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/vPs8gNl4MhY/res/4YC1bT1WVf1GarQ-highest.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="227" tvg-country="FR" group-title="TF1PLUS",227. LES MYSTÈRES DE L'AMOUR [720p-tf1.fr]
+#EXTINF:-1 tvg-chno="228" tvg-country="FR" group-title="TF1PLUS",228. LES TÉLÉFILMS DE NOËL [720p-tf1.fr]
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/vPs8gNl4MhY/res/SNcgPUCrLoZVL4eG-highest.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="229" tvg-country="FR" group-title="TF1PLUS",229. LES MYSTÈRES DE L'AMOUR [720p-tf1.fr]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/vPs8gNl4MhY/res/2rQ0jJNHU07CS0B-highest.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="228" tvg-country="FR" group-title="TF1PLUS",228. FAMILLES NOMBREUSES LA VIE XXL [720p-tf1.fr]
+#EXTINF:-1 tvg-chno="230" tvg-country="FR" group-title="TF1PLUS",230. FAMILLES NOMBREUSES LA VIE XXL [720p-tf1.fr]
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/vPs8gNl4MhY/res/cHqUgsqGCRkLEW5-highest.m3u8
 
 #EQUIDIA (28)
